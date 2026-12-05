@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-05",
+  "runs": [
+    "2026-12-05T11:48:04+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86686",
+          "title": "トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686",
+          "excerpt": "アメリカの1期目のトランプ政権で大統領補佐官を務め、機密情報を違法に取り扱った罪に問われたジョン・ボルトン氏に対し、裁判所は禁錮6か月の実刑判決を言い渡しました。",
+          "publishedAt": "2026-12-05T09:57:19+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86714",
+          "title": "神奈川 横須賀の住宅で火災 1人死亡 1人暮らしの男性か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86714",
+          "excerpt": "5日朝、神奈川県横須賀市の住宅で火事があり、男性1人が救助されましたがその後、死亡しました。 警察はこの家に1人で住む70歳の男性とみて確認を進めるとともに、火事の原因を調べています。",
+          "publishedAt": "2026-12-05T11:42:45+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
+          "title": "【気象解説動画】季節外れの大雨に注意",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
+          "excerpt": "6日・日曜日から前線が停滞して活動が活発になる見通しです。季節外れの大雨に注意してください。 画像をタップして動画をご覧ください。 （※5日のおはよう日本で放送。動画は1分56秒、データ放送ではご覧い…",
+          "publishedAt": "2026-12-05T08:12:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+          "title": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+          "excerpt": "イギリスとフランスの首脳がウクライナでの戦闘の長期化を話し合ったとする記録を、ロシアメディアなどが報じたことについて、両政府は、ロシアによる偽情報だとして強く非難しました。",
+          "publishedAt": "2026-12-05T11:15:53+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86639",
+          "title": "福岡県議会 海外活動経費の水増し 少なくとも4年前から",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86639",
+          "excerpt": "福岡県議会の議会事務局が海外活動で議員らが負担すべき飲食費をガイドや通訳などの業務委託費を水増しして公費から支出していた問題で、残されていた記録から、こうした水増しは少なくとも4年前には行われていたこ…",
+          "publishedAt": "2026-12-05T05:02:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86664",
+          "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86664",
+          "excerpt": "4日のニューヨーク株式市場では、半導体をはじめAI関連の銘柄に売り注文が広がり、ハイテク株の比率が高いナスダックの株価指数は前日から580ポイントあまり、率にして2.3％を超える大幅な下落となりました…",
+          "publishedAt": "2026-12-05T06:42:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
+          "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
+          "excerpt": "食料品の消費税減税関連法案は、7日、参議院の特別委員会で高市総理大臣の出席も求めて質疑が行われます。会期末まで1週間となる中、与党側は着実に審議を積み重ね、法案の成立を図りたいとしているのに対し、野党…",
+          "publishedAt": "2026-12-05T05:01:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86715",
+          "title": "群馬 館林 2階建て住宅で火事 1人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86715",
+          "excerpt": "5日未明、群馬県館林市の住宅で火事があり、焼け跡から1人が遺体で見つかりました。 火事のあとこの家に住む69歳の女性と連絡が取れなくなっているということで、警察が身元の確認を進めるとともに、火事の原因…",
+          "publishedAt": "2026-12-05T11:45:57+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86577",
+          "title": "【動画】Pickup NEWS（12月5日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86577",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-05T06:56:40+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
+          "title": "核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
+          "excerpt": "ニューヨークの国連で開かれていた核兵器禁止条約の初めての再検討会議は、最終日の4日、核のリスクが高まるなか、条約の実効性を強化するという政治宣言を採択して閉幕しました。",
+          "publishedAt": "2026-12-05T07:13:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86667",
+          "title": "アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86667",
+          "excerpt": "東南アジアを拠点に行われる特殊詐欺は、日本だけではなく、アメリカでも年間の被害額が日本円でおよそ3兆円に上る深刻な問題となっています。アメリカ国務省の高官は、東南アジア各国や日本などと連携し、取り締ま…",
+          "publishedAt": "2026-12-05T05:22:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
+          "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
+          "excerpt": "進学先以外の大学にも入学金を支払ういわゆる「二重払い」が受験生の負担となる中、入学金の返還などの対策をとった大学は2割あまりにとどまっていたことが文部科学省の調査で分かりました。",
+          "publishedAt": "2026-12-05T05:04:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86637",
+          "title": "インドネシアのパプア地方で62人死亡 偽情報の拡散が背景か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86637",
+          "excerpt": "インドネシアの当局は、今も分離独立運動が続くニューギニア島西部のパプア地方で今月広がった暴動で、これまでに62人が死亡したと発表しました。当局は、偽の情報の拡散が、暴動が拡大した背景にあるとしています…",
+          "publishedAt": "2026-12-05T00:01:55+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86635",
+          "title": "菊池寛賞 北大路欣也さんや山岸凉子さんなど5人に贈られる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86635",
+          "excerpt": "すぐれた文化活動に携わった個人や団体に贈られる菊池寛賞に、ことしは俳優の北大路欣也さんや漫画家の山岸凉子さんなど合わせて5人が選ばれ、4日、東京都内で贈呈式が行われました。",
+          "publishedAt": "2026-12-04T23:36:29+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86618",
+          "title": "アレフ調査めぐり公安調査官が刑事裁判に 名古屋地裁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86618",
+          "excerpt": "オウム真理教から名前を変えた教団「アレフ」の構成員らが、公安調査庁の調査官から自宅のインターホンを100回以上鳴らされたなどとして、団体規制法の職権乱用の罪で刑事裁判を開くよう求めたのに対し、名古屋地…",
+          "publishedAt": "2026-12-04T21:42:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86599",
+          "title": "「SENDAI光のページェント」始まる 仙台",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86599",
+          "excerpt": "杜の都・仙台の冬を光で彩る「SENDAI光のページェント」が始まりました。",
+          "publishedAt": "2026-12-04T20:56:25+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86587",
+          "title": "福岡県議会事務局 海外活動で議員ら負担すべき飲食費 公費支出",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86587",
+          "excerpt": "福岡県議会の議会事務局は、海外活動の際の議員らが負担すべき飲食費をガイドや通訳などの業務委託費を水増しして公費から支出していたことを明らかにしました。県議会の海外活動をめぐっては、議員が高額なホテルに…",
+          "publishedAt": "2026-12-04T20:30:15+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+          "title": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+          "excerpt": "アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOが、連邦議会上院の公聴会で行った証言について、トランプ大統領は「彼が会社を去らなければならないような内容は何もなかった」と述べ、フアン氏が…",
+          "publishedAt": "2026-12-05T05:11:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
+          "title": "LINEヤフー 利用者に無断で個人情報を外部企業へ送信",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
+          "excerpt": "LINEヤフーは、4日、運営するメールサービスで、メールの件名やメールアドレスなどを利用者に無断で5年9か月にわたって外部の企業に送信していたと発表しました。",
+          "publishedAt": "2026-12-05T01:26:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+          "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+          "excerpt": "円相場や株価に影響を及ぼすアメリカの雇用統計が4日発表され、11月の農業分野以外の就業者は10月から減少し市場の予想を大きく下回りました。",
+          "publishedAt": "2026-12-05T00:41:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86633",
+          "title": "成長戦略実行計画案 “来年度から5年間を「集中投資期間」に”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86633",
+          "excerpt": "政府は来週にも成長戦略の実行に向けた計画の案を示すことにしています。この中では、来年度から5年間を「集中投資期間」と位置づけ、おおむね四半期ごとに計画を点検する方針などを盛り込む見通しです。",
+          "publishedAt": "2026-12-04T23:54:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86636",
+          "title": "「109シネマズ」 不正アクセス調査のため今月7日休館へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86636",
+          "excerpt": "映画館の「109シネマズ」を運営する東急レクリエーションは、今週、不正アクセスを受けた影響で、4日からチケットの新規販売をすべて停止していますが、さらに調査などを行うため12月7日は全国の映画館を休館…",
+          "publishedAt": "2026-12-04T23:29:39+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86628",
+          "title": "ホテル事業手がける企業に不正アクセス 個人情報が漏えい",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86628",
+          "excerpt": "ビルをホテルとして活用する事業などを手がける「クルーズ」は、サーバーに不正アクセスを受け、ホテルの宿泊者のパスポート番号などが漏えいしたと発表しました。",
+          "publishedAt": "2026-12-04T22:47:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
+          "title": "家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
+          "excerpt": "家事代行サービスを手がける「ベアーズ」は、不正アクセスを受け、サービスの利用者9万7000人分余りの氏名、住所、電話番号、メールアドレス、口座情報、それに鍵を管理する情報などが漏えいしたと発表しました…",
+          "publishedAt": "2026-12-04T22:24:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de73966",
+          "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de73966",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる5日（日本時間）の動きを随…",
+          "publishedAt": "2026-12-05T11:18:53+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86685",
+          "title": "IMO 船舶の排出削減ルール合意見送り 発効時期遅れる見通し",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86685",
+          "excerpt": "船舶が排出する温室効果ガスを削減するための新たな国際的なルールの導入を目指す国連の専門機関、IMO＝国際海事機関の会合が開かれましたが、アメリカなどが内容の修正を求めるなか各国の意見の隔たりは埋まらず…",
+          "publishedAt": "2026-12-05T09:52:52+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86677",
+          "title": "ヨーロッパ各国などがロシアの「影の船団」制裁対象拡大で一致",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86677",
+          "excerpt": "制裁を回避して原油などを運ぶロシアの「影の船団」をめぐり、ヨーロッパを中心としたおよそ20の国と機関は、制裁の対象を船舶だけでなく、船長や海運業界などに拡大する方針で一致しました。",
+          "publishedAt": "2026-12-05T06:46:51+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86678",
+          "title": "キューバで小型機が反政府ビラを散布 政府「明らかな挑発」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86678",
+          "excerpt": "カリブ海の社会主義国キューバの首都ハバナで、小型機が上空からビラをまいて飛び去りました。政府を非難する内容が記されていたと報じられ、アメリカとの対立が続く中、ディアスカネル大統領は「明らかな挑発行為」…",
+          "publishedAt": "2026-12-05T06:45:30+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86657",
+          "title": "武藤駐ロシア大使 離任を前に会見 “対話続けることが重要”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86657",
+          "excerpt": "ロシアに駐在する日本の武藤大使が離任を前に記者会見し、北方領土問題を含む平和条約交渉などの再開に向けてウクライナへの侵攻が続く中でもロシアとの対話を続けていくことの重要性を強調しました。",
+          "publishedAt": "2026-12-05T05:39:00+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86672",
+          "title": "トランプ大統領 “G20にプーチン大統領は出席しないだろう”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86672",
+          "excerpt": "アメリカのトランプ大統領は南部フロリダ州で開かれるG20＝主要20か国の首脳会議にロシアのプーチン大統領が出席しないという見通しを示しました。",
+          "publishedAt": "2026-12-05T05:16:59+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86659",
+          "title": "「ノーベルウィーク」前に晩さん会のシェフとパティシエを発表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86659",
+          "excerpt": "スウェーデンのストックホルムでノーベル賞の受賞者を祝福する「ノーベルウィーク」が現地時間の6日から始まるのを前に、授賞式の後の晩さん会の料理やデザートを担当するシェフとパティシエが発表され、意気込みを…",
+          "publishedAt": "2026-12-05T05:07:08+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261205de86665",
+          "title": "ウクライナ 本格的な冬を前に電力復旧へ懸命の作業続く",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86665",
+          "excerpt": "ウクライナでは本格的な冬が始まる中、ロシア軍による攻撃で電力インフラへの被害が相次いでいて、首都キーウでは懸命の復旧作業が行われています。",
+          "publishedAt": "2026-12-05T04:14:25+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86632",
+          "title": "イスラエル“アイゼンコット氏の連立協議で進展”現地メディア",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86632",
+          "excerpt": "イスラエルで次の政権の樹立に向けて最大野党のアイゼンコット党首がネタニヤフ政権を支えてきた宗教政党の取り込みを図る中、現地メディアは両党の協議で進展があったと伝えました。",
+          "publishedAt": "2026-12-04T22:46:58+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261204de86423",
+          "title": "フアンCEO公聴会 疑惑追及相次ぐ“う回輸出拠点”マレーシアは",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86423",
+          "excerpt": "アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOは連邦議会上院の公聴会で、自社の先端半導体が中国にう回輸出されている可能性を認めました。 議員からは厳しい追及が相次ぎ、今後も会社の対応…",
+          "publishedAt": "2026-12-04T20:40:43+09:00",
+          "fetchedAt": "2026-12-05T11:48:04+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-07",
+  "runs": [
+    "2026-12-07T11:19:26+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87443",
+          "title": "前線は8日にかけて停滞 午後から再び雨が強まるおそれ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87443",
+          "excerpt": "前線の影響で、6日は九州北部を中心に大雨となりました。7日も広い範囲で大気の状態が不安定になっていて午後からは再び雨が強まる見込みです。前線は8日にかけて停滞する見込みで、大雨となった地域では土砂災害…",
+          "publishedAt": "2026-12-07T06:24:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
+          "title": "イスラエル最大野党党首 連立政権できると大統領に報告",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
+          "excerpt": "イスラエルで大統領の要請を受けて、次の政権の樹立に向けた連立協議を行ってきた最大野党「ヤシャル」のアイゼンコット党首が6日、政権を樹立できることを大統領に報告しました。これを受けて近く議会で信任投票が…",
+          "publishedAt": "2026-12-07T08:30:54+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87406",
+          "title": "福岡 駐輪場刺殺事件 強盗殺人の疑いで再逮捕へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87406",
+          "excerpt": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、現場から現金がなくなっていたことが捜査関係者への取材で分かりました。警察は、別の暴行事件で逮捕した49歳の容疑者が男性を殺害して現金を奪っ…",
+          "publishedAt": "2026-12-07T05:38:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+          "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+          "excerpt": "国会の会期末が5日後に迫る中、与党側は食料品の消費税減税関連法案の成立に全力を挙げ、引き続き野党に賛同を呼びかける方針です。これに対して野党側は法案を修正するよう求めるなど、与野党の隔たりは埋まってお…",
+          "publishedAt": "2026-12-07T05:02:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87372",
+          "title": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87372",
+          "excerpt": "安全保障関連の3文書の改定で、与党と防衛省が防衛費そのものを十分に確保したいとする中、政府内では関連経費の対象を拡大することが検討されています。防衛費をめぐる政府・与党内の調整は今週、大詰めを迎える見…",
+          "publishedAt": "2026-12-07T05:05:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87413",
+          "title": "ノーベル化学賞 そ※合さん ノーベル博物館でいすにサイン",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87413",
+          "excerpt": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三さんがノーベル博物館を訪れ、カフェのいすにサインする恒例の行事に参加しました。 【※「そ」は…",
+          "publishedAt": "2026-12-07T05:18:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
+          "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
+          "excerpt": "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…",
+          "publishedAt": "2026-12-07T05:43:46+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87320",
+          "title": "【動画】Pickup NEWS（12月7日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87320",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-07T09:55:53+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87329",
+          "title": "前橋 緊急銃猟でクマ1頭を駆除 専門家「他自治体も対策を」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87329",
+          "excerpt": "前橋市の市街地に出没し、地下水路にいることが確認されていたクマが、6日地下水路から逃げ出し、その後、「緊急銃猟」で駆除されました。市はクマが逃げ出した経緯など一連の対応を検証することにしています。",
+          "publishedAt": "2026-12-07T05:10:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87328",
+          "title": "原爆ドーム 世界遺産登録から30年 被爆の悲惨さを国内外に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87328",
+          "excerpt": "広島市の原爆ドームがユネスコの世界遺産に登録されて、7日で30年です。核兵器をめぐる国際情勢が厳しさを増す中、被爆の悲惨さを国内外に訴え続ける存在として、後世に守り継いでいくことが求められています。",
+          "publishedAt": "2026-12-06T21:41:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87166",
+          "title": "同じ思いの人減らしたい 認知症行方不明者 家族らが新組織発足",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87166",
+          "excerpt": "認知症による行方不明者が年間1万7000人前後の状況が続く中、全国の当事者家族や支援団体が連携する新たな組織が発足しました。代表に就任したのは、行方不明になった認知症の妻を捜して3年余りになる荒川勉さ…",
+          "publishedAt": "2026-12-06T21:00:41+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87322",
+          "title": "多様なケアラー団体が意見交換するフォーラム",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87322",
+          "excerpt": "病気や障害といったケアが必要な家族などを支える「ケアラー」の当事者団体が集い、課題や必要な支援を話し合うフォーラムが6日、都内で開かれました。",
+          "publishedAt": "2026-12-06T20:38:19+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87319",
+          "title": "沖縄の市民マラソン 異例の途中打ち切り 気温27度超えで",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87319",
+          "excerpt": "6日に行われた沖縄県内最大の市民マラソン「NAHAマラソン」は、気温が27度を超えるなどしてランナーが熱中症になるリスクが懸念されたとして、大会の実施本部がレースを途中で打ち切る異例の事態となりました…",
+          "publishedAt": "2026-12-06T20:29:58+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87265",
+          "title": "「海外の旅あきらめないで」発達障害の子どもが搭乗手続き体験",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87265",
+          "excerpt": "海外への空の旅をあきらめてほしくない。 空港での慣れない手続きに不安を感じるといった発達障害がある子どもたちが、国際線の搭乗手続きなどを体験する催しが、羽田空港で開かれました。",
+          "publishedAt": "2026-12-06T19:28:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87188",
+          "title": "滝川クリステルさん運転の車が駐車場で事故 警備員と息子けが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87188",
+          "excerpt": "6日午後、東京 港区のスーパーの駐車場でフリーアナウンサーの滝川クリステルさんが運転する車がスーパーの警備員と6歳の息子をはね、警備員が腰の骨を折る大けがをしました。 息子は軽傷だということで、警視庁…",
+          "publishedAt": "2026-12-06T21:09:50+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87190",
+          "title": "千葉 路線バスと乗用車が正面衝突 5人搬送 いずれも軽いけが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87190",
+          "excerpt": "6日午後、千葉市の県道で路線バスと乗用車が衝突する事故があり、バスの乗客5人がけがをして病院に搬送されました。 警察によりますと、いずれも軽いけがだということです。",
+          "publishedAt": "2026-12-06T17:48:08+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87118",
+          "title": "京王線 運転再開 桜上水駅とつつじヶ丘駅間の上下線",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87118",
+          "excerpt": "京王電鉄によりますと、京王線は人身事故の影響で桜上水駅とつつじヶ丘駅の間の上下線で運転を見合わせていましたが、午後2時50分すぎ、運転を再開しました。",
+          "publishedAt": "2026-12-06T15:23:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87053",
+          "title": "非正規公務員の全国電話相談 物価高背景に生活困窮の声",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87053",
+          "excerpt": "地方自治体や国で働く非正規の公務員を対象とした全国一斉の電話相談が行われ、物価高を背景に生活に困窮する相談などが寄せられています。",
+          "publishedAt": "2026-12-06T12:55:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87505",
+          "title": "【きょうのおはBiz 12月7日(月)】釧路港 マイワシに異変",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87505",
+          "excerpt": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…",
+          "publishedAt": "2026-12-07T11:01:59+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87275",
+          "title": "“次世代の車”見据え商社でも関連ビジネス強化の動き",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87275",
+          "excerpt": "次世代の車として、ソフトウエアの更新で性能をアップデートできる「SDV」と呼ばれる車の普及が見込まれる中、自動車メーカーだけでなく大手商社の間でも関連するビジネスを強化する動きが相次いでいます。",
+          "publishedAt": "2026-12-07T06:15:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87278",
+          "title": "正月控え もち価格の高止まりが続く コメ不足のあおりで",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87278",
+          "excerpt": "正月にかけて需要が高まるもちの価格が高止まりしています。原料として使われるもち米の価格が、主食用の高騰のあおりで値上がりしたことが主な要因です。",
+          "publishedAt": "2026-12-07T05:48:46+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87496",
+          "title": "「F16墜落の原因 別の米軍機が誤って攻撃目標とし捕捉か」米軍",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87496",
+          "excerpt": "アメリカ中央軍は12月4日ホルムズ海峡付近でF16戦闘機が墜落した原因について「別のアメリカ軍機が誤って攻撃目標として捕捉したためとみられる」と公表しました。",
+          "publishedAt": "2026-12-07T10:12:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87469",
+          "title": "フランス大統領選挙 有力候補ルペン氏と伊メローニ首相が接近",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87469",
+          "excerpt": "来年春のフランス大統領選挙で有力候補とされる極右政党のルペン氏が、イタリアを訪問し、右派政党を率いるメローニ首相との協力に意欲を示しました。",
+          "publishedAt": "2026-12-07T08:58:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87466",
+          "title": "CIA長官「来春以降 ロシアは外交的選択肢の検討迫られる」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87466",
+          "excerpt": "ウクライナ情勢をめぐりアメリカのCIA＝中央情報局の長官は、2027年の春以降、ロシアが、現在は進展していない外交的な選択肢の検討を迫られるという見通しを示しました。",
+          "publishedAt": "2026-12-07T08:34:57+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87463",
+          "title": "米民主党上院トップ シューマー院内総務 任期満了で引退表明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87463",
+          "excerpt": "アメリカの野党・民主党の上院トップのシューマー院内総務は2029年1月の任期満了とともに政界を引退すると表明しました。 シューマー氏は76歳で世代交代を求める声が強まっていました。",
+          "publishedAt": "2026-12-07T07:21:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87454",
+          "title": "戦時下のキーウでクリスマスツリー点灯 平和を願う市民の声",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87454",
+          "excerpt": "ウクライナの首都キーウでクリスマスツリーの点灯式が行われ、訪れた市民からは1日も早い平和を望む声が聞かれました。",
+          "publishedAt": "2026-12-07T07:07:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87388",
+          "title": "オーストラリア15人死亡の銃撃事件から1年 犠牲者を追悼",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87388",
+          "excerpt": "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。",
+          "publishedAt": "2026-12-07T05:54:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87433",
+          "title": "フーシ派がリヤドのランドマーク高層ビルへの攻撃を主張",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87433",
+          "excerpt": "イエメンの反政府勢力フーシ派は対立するサウジアラビアの首都リヤドの中心部にある高層ビルを攻撃したと主張しました。 サウジアラビア側がイエメンの首都を攻撃したことへの報復だとしていて、攻撃の応酬が続い…",
+          "publishedAt": "2026-12-07T05:34:58+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261207de87432",
+          "title": "「ロシア軍が市民を狙う戦術に切り替えた」ゼレンスキー大統領",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87432",
+          "excerpt": "ウクライナのゼレンスキー大統領は、ロシア軍が一般市民や民間インフラを攻撃目標とする新たな戦術に切り替えたと主張し、ロシアへの圧力を強めるよう呼びかけました。",
+          "publishedAt": "2026-12-07T05:22:22+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de73967",
+          "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月6日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de73967",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる6日（日本時間）の動きを随…",
+          "publishedAt": "2026-12-06T15:26:55+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87060",
+          "title": "米軍が13人殺害の元軍医に銃殺刑執行 死刑制度議論にも影響",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87060",
+          "excerpt": "アメリカ軍は、基地で銃を乱射し、兵士など13人を殺害したとして殺人などの罪に問われ、死刑判決を受けた元軍医に対し銃殺刑を執行しました。 軍による銃殺刑の執行は1945年以来で、アメリカメディアは「死刑…",
+          "publishedAt": "2026-12-06T14:01:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+          "title": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+          "excerpt": "アメリカのIT大手「グーグル」傘下の「YouTube」は、完全にAIでつくられた楽曲を定額課金サービスの収益分配の対象から外すと発表しました。 対策を講じることでアーティストの収入を確保するねらいがあ…",
+          "publishedAt": "2026-12-06T13:20:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261206de87071",
+          "title": "米ヘグセス国防長官“日本は当事国として防衛費増額を”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87071",
+          "excerpt": "アメリカのヘグセス国防長官は、日本は厳しい安全保障環境を踏まえて当事国として防衛費を増額させるべきだという考えを示しました。",
+          "publishedAt": "2026-12-06T13:18:00+09:00",
+          "fetchedAt": "2026-12-07T11:19:26+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

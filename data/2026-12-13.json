@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-13",
+  "runs": [
+    "2026-12-13T18:00:01+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90787",
+          "title": "相続人なき国庫帰属の財産1285億円 2年連続で1200億円超に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90787",
+          "excerpt": "亡くなった人が残した財産のうち相続人がいないために国庫に納められた昨年度（2025年度）の金額が2年連続で1200億円を超えたことがわかりました。",
+          "publishedAt": "2026-12-13T17:49:47+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+          "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+          "excerpt": "先月行われたアメリカの中間選挙で、連邦議会下院のすべての議席が確定し、野党・民主党が1990年以来となる260議席を獲得しました。今後、トランプ政権への圧力を強める構えです。",
+          "publishedAt": "2026-12-13T16:14:29+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
+          "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
+          "excerpt": "国会の会期が延長されたことを踏まえ、自民党の鈴木幹事長は、食料品の消費税減税関連法案や衆議院議員の定数削減法案は、先の衆議院選挙で国民に約束した公約だとして、確実に成立させたいという考えを示しました。",
+          "publishedAt": "2026-12-13T17:53:34+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
+          "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
+          "excerpt": "12日、東京・足立区のアパートの1室で住人の20代の女性が死亡しているのが見つかった事件で、女性には刃物による刺し傷などがあわせて11か所あったことが警視庁への取材で分かりました。女性の知人とみられる…",
+          "publishedAt": "2026-12-13T11:43:49+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
+          "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
+          "excerpt": "全日空は、会社が運営するマイレージサービスのシステムで不正なアクセスが確認され、航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました。これまでのところ運航に大きな影響は…",
+          "publishedAt": "2026-12-13T10:41:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+          "title": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+          "excerpt": "ヨーロッパ南東部のセルビアにある防衛産業の工場で起きた大規模な爆発で、これまでに11人が死亡し、1700人以上がけがをしました。",
+          "publishedAt": "2026-12-13T05:42:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+          "title": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+          "excerpt": "アメリカのトランプ大統領は、11日のウクライナのゼレンスキー大統領との電話会談で、ロシアのプーチン大統領と直接、交渉するためモスクワを訪れるよう促したとイギリスのメディアが報じました。",
+          "publishedAt": "2026-12-13T07:44:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90835",
+          "title": "一時自力航行不能の旅客船「飛鳥2」横浜港到着 けが人などなし",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90835",
+          "excerpt": "12日夜、電気系統の不具合で一時自力で航行できなくなった旅客船が、復旧作業を終えて13日午後、横浜港に到着しました。乗客と乗組員1300人余りにけがなどはありませんでした。",
+          "publishedAt": "2026-12-13T16:22:40+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90783",
+          "title": "愛媛 佐田岬沖 小型機墜落で3人の捜索続く 機体引き揚げ検討も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90783",
+          "excerpt": "大分空港を離陸した小型機が愛媛県の佐田岬の沖合に墜落した事故で、海上保安庁は13日も機体が見つかった海域を中心に搭乗していた3人の捜索を続けていて、今後、機体の引き揚げも検討することにしています。",
+          "publishedAt": "2026-12-13T11:41:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90766",
+          "title": "富山 砺波 車に3人はねられ2人意識不明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90766",
+          "excerpt": "12日夜、富山県砺波市で道路を横断していた3人が乗用車にはねられ、このうち30代の男性2人が意識不明の重体となっています。",
+          "publishedAt": "2026-12-13T11:05:14+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90761",
+          "title": "兵庫 佐用町 養鶏場で火事 ひな約2万羽焼ける",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90761",
+          "excerpt": "13日朝早く、兵庫県佐用町の養鶏場から火が出て鶏舎1棟が全焼し、飼われていた鶏のひなおよそ2万羽が焼けました。",
+          "publishedAt": "2026-12-13T10:15:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90741",
+          "title": "脳腫瘍のマウス生存延ばす実験成功 鍵は“がん幹細胞” 山形大",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90741",
+          "excerpt": "治療薬が効きにくくがんの再発の原因の1つとされる「がん幹細胞」という細胞について山形大学のグループは、この細胞に含まれる特定のたんぱく質の働きを薬で抑えることで、脳腫瘍のマウスの生存期間を延ばす実験に…",
+          "publishedAt": "2026-12-13T07:01:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90690",
+          "title": "【動画】Pickup NEWS（12月13日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90690",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-13T14:19:04+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90727",
+          "title": "旅客船 飛鳥2 相模湾沖で一時航行できず 電気系統不具合か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90727",
+          "excerpt": "13日、横浜港に到着予定の大型旅客船「飛鳥2」が12日夜、相模湾沖で一時、自力で航行できない状態になりました。",
+          "publishedAt": "2026-12-13T09:14:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
+          "title": "硫黄島の噴火で溶岩流を確認 気象庁は船舶に警戒呼びかけ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
+          "excerpt": "小笠原諸島の硫黄島について、気象庁は、「溶岩流」が確認されるなど、活発な噴火活動が続いているとして、付近を航行する船舶に警戒するよう呼びかけています。",
+          "publishedAt": "2026-12-13T05:35:23+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90710",
+          "title": "世田谷一家殺害事件から26年 遺族が都内で講演",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90710",
+          "excerpt": "東京・世田谷区で一家4人が殺害された事件から26年となるのを前に、被害者の遺族が12日都内で講演し、遺族としての苦悩やその後の自身の活動などについて語りました。",
+          "publishedAt": "2026-12-13T05:30:04+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
+          "title": "愛媛 佐田岬沖 小型機墜落事故 13日も搭乗3人の捜索続く",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
+          "excerpt": "大分空港を離陸した小型機が愛媛県の佐田岬の沖合に墜落した事故で、海上保安庁は13日も小型機とみられる機体が見つかった海域を中心に搭乗していた3人の捜索を続けています。",
+          "publishedAt": "2026-12-13T04:47:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90717",
+          "title": "EV購入補助 来月登録車から再び対象で最終調整 最大78万円軸に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90717",
+          "excerpt": "先月終了したEV＝電気自動車などを購入する際の補助について、政府は、来月、新車登録した車から、再び補助の対象とする方向で最終的な調整を進めています。 来年度に入ってから申請を受け付け、さかのぼって支…",
+          "publishedAt": "2026-12-13T05:23:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90815",
+          "title": "南京事件追悼式典で中国副首相「軍国主義再燃決して許さない」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90815",
+          "excerpt": "日中関係の悪化した状態が続く中、中国の南京で旧日本軍が多くの市民を殺害したなどとされる「南京事件」の追悼式典が開かれ劉国中副首相は、「軍国主義の再燃は決して許さない」と主張しました。",
+          "publishedAt": "2026-12-13T15:01:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90813",
+          "title": "中国「一帯一路」の一環 マレーシアの鉄道が一部区間で開通",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90813",
+          "excerpt": "中国の巨大経済圏構想、「一帯一路」のプロジェクトのひとつであるマレーシアの東海岸鉄道の一部区間が12日、着工からおよそ9年を経て開通しました。",
+          "publishedAt": "2026-12-13T14:53:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90802",
+          "title": "陸自の長射程ミサイル北海道配備に北朝鮮が反発「標的に指定」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90802",
+          "excerpt": "陸上自衛隊の長射程ミサイルの北海道への配備が始まったことについて、北朝鮮は、配備される地域を「重要な標的として指定せざるを得なくなった」などと反発しています。",
+          "publishedAt": "2026-12-13T13:33:02+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74041",
+          "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月13日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74041",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる13日（日本時間）の動きを…",
+          "publishedAt": "2026-12-13T08:02:51+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90731",
+          "title": "ウクライナ エネルギー施設攻撃で「最も命が脅かされる冬に」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90731",
+          "excerpt": "ウクライナではロシア軍によるエネルギー関連施設への攻撃がほぼ毎日続き、停電が深刻化していて、国連機関は「子どもたちにとって侵攻開始以降、最も命が脅かされる冬になるおそれがある」と警鐘を鳴らしています。",
+          "publishedAt": "2026-12-13T05:47:51+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+          "title": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+          "excerpt": "アメリカのホワイトハウスはトランプ大統領と中国の習近平国家主席が今月15日に夕食を交えた会談を行うと明らかにしました。南部フロリダ州で開かれるG20＝主要20か国の首脳会議にあわせて行われ、両首脳によ…",
+          "publishedAt": "2026-12-13T05:07:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+          "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+          "excerpt": "高市総理大臣は、アメリカで開催されるG20サミットにあわせて、EU＝ヨーロッパ連合のフォンデアライエン委員長と会談する見通しです。EUが検討する域内生産のEV＝電気自動車への優遇措置を念頭に、双方によ…",
+          "publishedAt": "2026-12-13T05:02:00+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261212de90696",
+          "title": "イランが米国の支援提案を拒否「侮辱だ」 米報道",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90696",
+          "excerpt": "イランでインフルエンザの流行や燃料不足が深刻化する中、アメリカのトランプ政権が医薬品や燃料の支援を提案し、イラン側に拒否されたとアメリカのメディアが報じました。",
+          "publishedAt": "2026-12-12T21:49:36+09:00",
+          "fetchedAt": "2026-12-13T18:00:01+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

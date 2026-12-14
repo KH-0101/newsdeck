@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-14",
+  "runs": [
+    "2026-12-14T18:24:09+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91212",
+          "title": "小泉防衛相「特別防衛監察」実施を表明【ライブ配信予定】",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91212",
+          "excerpt": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は、実態を調べるため特別防衛監察を行うことを明らかにしました。",
+          "publishedAt": "2026-12-14T18:09:59+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+          "title": "今年の漢字は「嵐」 アイドル活動終了や災害受け",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+          "excerpt": "ことし1年の世相を漢字ひと文字で表す「今年の漢字」が京都の清水寺で発表され、「嵐」の文字が選ばれました。",
+          "publishedAt": "2026-12-14T17:06:55+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91080",
+          "title": "“ルフィ”事件で詐欺グループトップに死刑判決 東京地裁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91080",
+          "excerpt": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われた特殊詐欺グループのトップ、渡邉優樹被告に対し、東京地方裁判所は「既存の強盗致死事件の枠組みでは捉えきれないような極めて卑劣…",
+          "publishedAt": "2026-12-14T18:07:36+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+          "title": "【詳しく】消費税減税関連法 参議院本会議で可決・成立",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+          "excerpt": "食料品の消費税減税関連法は、14日の参議院本会議で採決が行われ、自民・維新両党などの賛成多数で可決・成立しました。来年4月から2年間、食料品の消費税率は1％に引き下げられることになります。",
+          "publishedAt": "2026-12-14T17:58:03+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91174",
+          "title": "食料品の消費税率1％に 来年4月から2年間 影響は？",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91174",
+          "excerpt": "来年4月から食料品の消費税率が1％に引き下げられますが、外食は税率が10％と変わらないことから、客足への影響を懸念する声が出ています。",
+          "publishedAt": "2026-12-14T18:02:11+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91113",
+          "title": "巨人 松井監督がドラフト1位横浜高校の織田投手と面談",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91113",
+          "excerpt": "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。14日の面談で、結論は出なかったということですが、松井監督は「とにかく、ご縁があることを願っている」…",
+          "publishedAt": "2026-12-14T16:09:57+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91263",
+          "title": "常陸宮さま 脳梗塞で入院",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91263",
+          "excerpt": "上皇さまの弟の常陸宮さまが14日午前、脳梗塞と診断され、入院されました。意識はあり、会話はできる状態だということです。",
+          "publishedAt": "2026-12-14T16:59:09+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91394",
+          "title": "JR馬喰町駅でのホーム突き落とし事件 容疑者の鑑定留置始まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91394",
+          "excerpt": "先月、東京・中央区のJR馬喰町駅で19歳の女子大学生がホームから突き落とされて死亡した事件で、検察は逮捕された中国籍の20歳の容疑者について、刑事責任能力を調べるための「鑑定留置」を14日から始めまし…",
+          "publishedAt": "2026-12-14T18:00:45+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91315",
+          "title": "介護2割負担拡大の場合は配慮措置 増加額月7000円上限の方針",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91315",
+          "excerpt": "65歳以上の高齢者が介護保険サービスを受ける際、2割負担となる人の対象拡大の議論が進むなか、厚生労働省は、対象が拡大された場合には負担の増加額の上限を当面の間、月7000円に抑える配慮措置を導入する方…",
+          "publishedAt": "2026-12-14T16:36:53+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91218",
+          "title": "麻生コンクリート工業 JIS不適合製品 水道管敷設工事でも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91218",
+          "excerpt": "麻生コンクリート工業が製造した生コンクリートをめぐる問題で、新たに水道管敷設工事の現場でもJIS＝日本産業規格に適合しない生コンクリートが使われていたことがわかりました。",
+          "publishedAt": "2026-12-14T13:42:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91180",
+          "title": "自民 安全保障調査会が幹部会合 3文書骨子案めぐり意見交換",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91180",
+          "excerpt": "安全保障関連の3文書の年内の改定に向けて、自民党は安全保障調査会の幹部会合を開き先に高市総理大臣が表明した防衛費の水準について説明を受けました。また、政府側から3文書の骨子案が示され、意見を交わしまし…",
+          "publishedAt": "2026-12-14T13:34:46+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91206",
+          "title": "愛媛 佐田岬沖の小型機墜落事故 搭乗者3人の捜索続く",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91206",
+          "excerpt": "愛媛県の佐田岬沖で起きた小型機の墜落事故で、海上保安庁は搭乗していた3人の捜索を続けるとともに、海底で見つかった機体を引き揚げる方法などについて検討を進めることにしています。",
+          "publishedAt": "2026-12-14T13:23:13+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91176",
+          "title": "入管収容女性死亡 判決受け遺族が謝罪や再発防止求め申し入れ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91176",
+          "excerpt": "2021年、名古屋市の入管施設で収容中に体調不良を訴えて亡くなったスリランカ人女性の遺族が国を訴えた裁判で、先週、国の対応の違法性を認める判決が言い渡されたことを受けて、遺族と弁護団が謝罪や再発防止を…",
+          "publishedAt": "2026-12-14T12:50:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
+          "title": "熊本 九州道下り宮原SA付近で車6台の事故 4人搬送",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
+          "excerpt": "14日朝、熊本県氷川町の九州自動車道の下り線でトラックやワゴン車など6台が関係する事故があり、警察によりますと4人が病院に搬送されました。いずれも意識はあるということで、警察が事故の詳しい状況を調べて…",
+          "publishedAt": "2026-12-14T12:03:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90882",
+          "title": "【動画】Pickup NEWS（12月14日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90882",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-14T13:46:33+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90946",
+          "title": "「ルフィ」広域強盗事件 詐欺グループトップにきょう判決",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90946",
+          "excerpt": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われている特殊詐欺グループのトップの渡邉優樹被告に14日、判決が言い渡されます。 検察が殺意を認定していない強盗致死事件として…",
+          "publishedAt": "2026-12-14T07:18:25+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90954",
+          "title": "冬休み前に大学生ボランティアが歌舞伎町で少年に注意呼びかけ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90954",
+          "excerpt": "冬休みを前に中学生や高校生などが闇バイトなどの犯罪に巻き込まれないようにしようと、東京・歌舞伎町では大学生のボランティアが警察官とともに見回りを行い、少年たちに注意を呼びかけました。",
+          "publishedAt": "2026-12-13T21:14:34+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90942",
+          "title": "ゲームで「闇バイト」の危険を学ぶ催し 東京 国分寺",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90942",
+          "excerpt": "若い世代にゲームを通じて「闇バイト」の危険を学んでもらうイベントが都内で開かれました。",
+          "publishedAt": "2026-12-13T20:46:31+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90901",
+          "title": "愛媛沖 小型機墜落 水中カメラ“機内に3人の人影らしきもの”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90901",
+          "excerpt": "大分空港を離陸した小型機が愛媛県の佐田岬の沖合に墜落し搭乗していた3人の行方が分からなくなっている事故で、第6管区海上保安本部は、小型機の運航会社から水中カメラの調査で機内に3人の人影らしきものが写っ…",
+          "publishedAt": "2026-12-13T21:02:33+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91433",
+          "title": "円相場 値下がり 日米の金利差拡大の見方広がる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91433",
+          "excerpt": "週明けの14日の東京外国為替市場は、日米の金利差が拡大するとの見方から、円を売ってドルを買う動きが出て円相場は値下がりました。",
+          "publishedAt": "2026-12-14T18:07:20+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91372",
+          "title": "ニデック大株主の香港投資ファンド 永守氏などに株主代表訴訟",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91372",
+          "excerpt": "電子部品大手「ニデック」の不正会計問題をめぐって、“物言う株主”として知られる大株主の香港の投資ファンドが、創業者の永守重信氏や創業メンバーの元会長など旧経営陣3人に対して、あわせて4400億円あまり…",
+          "publishedAt": "2026-12-14T17:49:49+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91380",
+          "title": "日中経済協会 来年3月下旬 北京に訪問団派遣を中国側に打診",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91380",
+          "excerpt": "日本の経済界の代表でつくる「日中経済協会」は、来年3月下旬から中国・北京に訪問団を派遣することを中国側に打診し、参加する企業の募集など本格的な準備に入ることがわかりました。日中関係の悪化でことしの派遣…",
+          "publishedAt": "2026-12-14T18:15:03+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91352",
+          "title": "ウォンテッドリー 利用者の勤務先や氏名など流出",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91352",
+          "excerpt": "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。",
+          "publishedAt": "2026-12-14T17:33:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91364",
+          "title": "メタ インスタやフェイスブック一部で投稿できないなどの障害",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91364",
+          "excerpt": "アメリカのIT大手「メタ」は、フェイスブックやインスタグラムなどの一部のユーザーの間で、画像をアップロードできないなどの障害が発生していると明らかにしました。",
+          "publishedAt": "2026-12-14T17:27:57+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91274",
+          "title": "ヨドバシカメラ 客のメールアドレス約1000万件流出",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91274",
+          "excerpt": "ヨドバシカメラは、会社のシステムが不正アクセスを受け、客のメールアドレスおよそ1000万件が流出したと発表しました。",
+          "publishedAt": "2026-12-14T15:22:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91081",
+          "title": "中国で拘束の製薬会社社員が刑期終え帰国 日本大使館",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91081",
+          "excerpt": "3年前に中国の北京で拘束され、「スパイ活動を行った」として懲役3年6か月の判決を受けた大手製薬会社の日本人男性社員が刑期を終えて出所し、14日に日本に帰国しました。",
+          "publishedAt": "2026-12-14T18:19:02+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91143",
+          "title": "株価 値上がり 原油価格下落や日銀短観から買い注文広がる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91143",
+          "excerpt": "週明けの14日の東京株式市場、半導体関連の銘柄を中心に買い注文が広がり、株価は値上がりしました。",
+          "publishedAt": "2026-12-14T17:25:29+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91056",
+          "title": "きょうのおはBiz 12月14日(月) 転換期迎えるドイツ自動車業界",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91056",
+          "excerpt": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…",
+          "publishedAt": "2026-12-14T11:21:13+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
+          "title": "日銀短観 大企業の製造業は7期連続の改善",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
+          "excerpt": "日銀が14日発表した短観＝企業短期経済観測調査で、大企業の製造業の景気判断を示す指数は、プラス27ポイントと、前回の調査を3ポイント上回り、7期連続の改善となりました。",
+          "publishedAt": "2026-12-14T17:48:29+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90915",
+          "title": "ANA系の航空貨物が受付停止 不正アクセスの影響で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90915",
+          "excerpt": "ANAホールディングスは、グループの航空貨物会社のシステムで不正なアクセスが確認され、国内の貨物の受付を全面的に停止したことを明らかにしました。復旧の見通しは立っていないということで、大手運送会社など…",
+          "publishedAt": "2026-12-13T18:33:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74042",
+          "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月14日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74042",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる14日（日本時間）の動きを…",
+          "publishedAt": "2026-12-14T15:47:26+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91261",
+          "title": "中国 習主席 EU・ドイツと相次ぎ首脳会談 貿易摩擦強まる中",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91261",
+          "excerpt": "G20＝主要20か国の首脳会議にあわせてアメリカを訪れている中国の習近平国家主席が、EU＝ヨーロッパ連合のフォンデアライエン委員長やドイツのメルツ首相と相次いで会談しました。中国の急速な輸出拡大によっ…",
+          "publishedAt": "2026-12-14T15:23:59+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91148",
+          "title": "中国 内陸部の甘粛省で地震 61人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91148",
+          "excerpt": "中国内陸部の甘粛省で14日朝、マグニチュード5.8の地震が発生し、これまでに61人の死亡が確認され、当局が救助活動にあたっています。",
+          "publishedAt": "2026-12-14T14:40:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
+          "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
+          "excerpt": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。 …",
+          "publishedAt": "2026-12-14T11:16:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91034",
+          "title": "仏大統領選 急伸する右派リスナール氏が初の大規模集会",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91034",
+          "excerpt": "来年春のフランス大統領選挙をめぐり、最近の世論調査で急速に支持を伸ばしているカンヌ市長のリスナール氏が初めて大規模な集会を開き、経済面での規制緩和や移民政策の厳格化の必要性などを訴えました。",
+          "publishedAt": "2026-12-14T08:17:14+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91036",
+          "title": "イスラエル新外相「ガザの苦しみは惨事」和平計画実行を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91036",
+          "excerpt": "イスラエルの政権交代で新しい外相に就任したラピド氏は、パレスチナのガザ地区について「住民の苦しみは惨事で、イスラエルの安全保障のためにもならない」と述べ、和平計画の実行に取り組む考えを示しました。",
+          "publishedAt": "2026-12-14T08:12:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91027",
+          "title": "セルビアの大規模爆発 あらゆる可能性排除せず原因調べる考え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91027",
+          "excerpt": "ヨーロッパ南東部のセルビアにある防衛産業の工場で起きた大規模な爆発では、死者がさらに増えて14人となりました。 現場では小規模な爆発が続いているということで、セルビアの大統領代行は会見で、あらゆる可…",
+          "publishedAt": "2026-12-14T07:46:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90962",
+          "title": "米で中国系移民襲撃死を受けアジア系への暴力に抗議する集会",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90962",
+          "excerpt": "アメリカでは中国人の移民の男性がニューヨークの地下鉄で襲われ、その後、死亡した事件をきっかけに、アジア系の人たちに対する差別や暴力に抗議する動きが広がっています。",
+          "publishedAt": "2026-12-14T07:37:45+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91010",
+          "title": "ゼレンスキー大統領「和平妨げるのはロシア」 G20各国をけん制",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91010",
+          "excerpt": "ウクライナのゼレンスキー大統領は、G20＝主要20か国の首脳会議を前にロシアが常に和平プロセスを妨げてきたと指摘したうえで「ロシアを国際舞台で歓迎しようとする際に、この明白な事実を忘れるべきではない」…",
+          "publishedAt": "2026-12-14T06:56:37+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91015",
+          "title": "ウクライナ発祥のクリスマスソング キーウの教会で合唱",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91015",
+          "excerpt": "クリスマスが近づくなか、ウクライナの教会で子どもたちが世界的に知られるウクライナ発祥のクリスマスソングを歌い、澄んだ歌声を響かせました。",
+          "publishedAt": "2026-12-14T07:14:45+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+          "title": "バンコク チャオプラヤ川 フェリーが桟橋に衝突 日本人5人けが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+          "excerpt": "タイの首都バンコクを流れるチャオプラヤ川で外国人観光客らを乗せたフェリーが桟橋に衝突する事故があり、警察などによりますと、日本人5人を含む24人がけがをしました。 運輸当局は観光客の利用が増える年末…",
+          "publishedAt": "2026-12-14T04:40:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+          "title": "G20開幕へ トランプ氏「貿易や戦争と平和について話し合う」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+          "excerpt": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれます。トランプ大統領は「特に貿易や戦争と平和について話し合う」と意欲を示しました。",
+          "publishedAt": "2026-12-14T18:17:33+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90923",
+          "title": "ロシアで拘束された北海道新聞記者を励ます手紙書く催し 都内",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90923",
+          "excerpt": "ロシアの治安機関に拘束され、勾留が延長された北海道新聞の今井裕紀記者を励ますために手紙を書く催しが13日、東京都内で開かれました。",
+          "publishedAt": "2026-12-13T18:50:00+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261213de90909",
+          "title": "イスラエルで新政権への抗議集会 一部で混乱も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90909",
+          "excerpt": "4年ぶりに政権が交代したイスラエルで新政権に抗議する集会が行われ、退任したばかりのネタニヤフ前首相は「ともにイスラエルを救おう」と呼びかけ、政権奪還を目指す姿勢を改めて強調しました。",
+          "publishedAt": "2026-12-13T18:46:16+09:00",
+          "fetchedAt": "2026-12-14T18:24:09+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

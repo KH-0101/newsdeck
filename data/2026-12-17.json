@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-17",
+  "runs": [
+    "2026-12-17T10:43:22+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
+          "title": "【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
+          "excerpt": "陸上自衛隊の25歳の隊員が長野県松本市の「私的な訓練」と称した集まりに参加したあと死亡した事件で、警察は主催した元自衛隊員と参加した現役の自衛隊員4人の合わせて5人を、死亡した隊員に暴行を加えけがをさ…",
+          "publishedAt": "2026-12-17T10:29:49+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92769",
+          "title": "野党 陸自“私的訓練”事件で情報共有のあり方などただす方針",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92769",
+          "excerpt": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。",
+          "publishedAt": "2026-12-17T05:09:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92765",
+          "title": "ドラフト1位 横浜高校の織田翔希投手が巨人に入団の意向",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92765",
+          "excerpt": "プロ野球、巨人からドラフト1位で指名された横浜高校の織田翔希投手が巨人に入団する意向を固めたことが関係者への取材でわかりました。",
+          "publishedAt": "2026-12-17T07:14:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92785",
+          "title": "大阪 浪速区 多重事故で11人けが ひき逃げで捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92785",
+          "excerpt": "17日未明、大阪 浪速区の市道で乗用車がタクシーに追突するなどあわせて車7台が関係する事故があり、あわせて11人がけがをしました。最初に追突した車の運転手が現場から立ち去っていて警察はひき逃げ事件とし…",
+          "publishedAt": "2026-12-17T07:54:58+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+          "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+          "excerpt": "日銀は、きょうから金融政策決定会合を開きます。 前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…",
+          "publishedAt": "2026-12-17T04:09:07+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+          "title": "安保3文書 与党詰めの調整 合意すれば あす閣議決定方針",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+          "excerpt": "安全保障関連の3文書の年内の改定に向けて、自民党と日本維新の会は、きょう非核三原則の扱いや原子力潜水艦の保有の是非をめぐって詰めの調整を行い、合意したい考えです。政府は与党の合意が得られれば、あす3文…",
+          "publishedAt": "2026-12-17T04:16:02+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92745",
+          "title": "アシアナ航空が大韓航空と統合 38年の歴史に幕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92745",
+          "excerpt": "韓国最大手の航空会社、大韓航空と国内2位のアシアナ航空が17日経営統合し、アシアナ航空は40年近くの歴史に幕を下ろしました。",
+          "publishedAt": "2026-12-17T03:57:26+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92818",
+          "title": "作家の深沢潮さん名誉毀損訴訟 高山正之さんなどに賠償命令",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92818",
+          "excerpt": "作家の深沢潮さんが、月刊誌の記事などで名誉を傷つけられたとして、執筆したジャーナリストの高山正之さんなどを訴えた裁判で、東京地方裁判所は55万円の賠償を命じる判決を言い渡しました。",
+          "publishedAt": "2026-12-17T10:37:10+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92772",
+          "title": "羽田航空機衝突事故 旅客機は海保機視認できず 運安委検証結果",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92772",
+          "excerpt": "2024年、羽田空港で起きた航空機の衝突事故について、国の運輸安全委員会が当時の状況を再現したところ、滑走路上に停止していた海上保安庁機を旅客機が目で確認することができなかったことがわかりました。",
+          "publishedAt": "2026-12-17T10:30:19+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92788",
+          "title": "IHI 航空機エンジン部品試験で社内ルール違反 一部の製造停止",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92788",
+          "excerpt": "大手機械メーカーのIHIは、航空機のエンジンの部品を製造する際の試験で社内ルール違反が見つかり、一部の部品で製造を停止していると明らかにしました。",
+          "publishedAt": "2026-12-17T08:00:36+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92695",
+          "title": "【動画】Pickup NEWS（12月17日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92695",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-17T09:54:19+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92740",
+          "title": "民泊トラブル対応で観光庁が夜間・休日のコールセンター開設",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92740",
+          "excerpt": "騒音など民泊をめぐるトラブルが後を絶たないことから、観光庁は17日から東京 新宿区などで夜間や休日に近隣住民からの苦情を受け付けるコールセンターを開設し、情報の把握を進めることにしています。",
+          "publishedAt": "2026-12-17T04:00:26+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92692",
+          "title": "愛知 小牧の強盗傷害事件で23歳被告起訴 中高生4人を家裁送致",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92692",
+          "excerpt": "11月、愛知県小牧市の住宅で80代の女性が殴られて財布が奪われた事件で、検察は、岐阜県に住む23歳の被告を強盗傷害の罪などで起訴するとともに、仙台市の中高生4人を家庭裁判所に送りました。 捜査関係者に…",
+          "publishedAt": "2026-12-16T20:30:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92385",
+          "title": "不正送金された資産はどこへ “外国人トクリュウ”の実態",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92385",
+          "excerpt": "被害が相次ぐ口座からの不正送金で奪われた金はどこへ消えているのか。 山形県の企業などのインターネット口座から預金が相次いで奪われた連続不正送金事件で、警察が捜査したところ、ベトナム人数十人のグループ…",
+          "publishedAt": "2026-12-16T19:54:15+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92680",
+          "title": "福島 大熊町 来年春ごろ「特定帰還居住区域」一部の解除目指す",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92680",
+          "excerpt": "東京電力福島第一原発の事故に伴う避難指示が続く福島県大熊町で、先行して除染などが進められている「特定帰還居住区域」の一部について、町が来年の春ごろに避難指示の解除を目指す方針を固めたことがわかりました…",
+          "publishedAt": "2026-12-16T19:33:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92650",
+          "title": "香港で日本語能力試験 46人不正行為などで資格取り消し",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92650",
+          "excerpt": "香港で今月実施された日本語能力試験の試験中に、イヤホンや電子機器を使って不正行為をしたなどとして、46人の受験資格が取り消されました。",
+          "publishedAt": "2026-12-16T18:39:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92804",
+          "title": "日台の窓口機関が技術革新や防災など協力へ対話枠組みを設置",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92804",
+          "excerpt": "日本と台湾の双方の窓口機関は16日、技術革新や防災などの分野で協力や投資を促進するため対話の枠組みを設けることで合意したと発表しました。",
+          "publishedAt": "2026-12-17T09:53:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92760",
+          "title": "アメリカ小売売上高11月は横ばい 消費の底堅さ続くかが焦点",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92760",
+          "excerpt": "アメリカの個人消費の動向を示す11月の小売業の売上高は10月から横ばいとなりました。年末商戦が続くなか、アメリカ経済を支える堅調な個人消費を維持できるかが焦点となります。",
+          "publishedAt": "2026-12-17T03:53:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92724",
+          "title": "政府 データセンターの騒音・排熱への対応強化へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92724",
+          "excerpt": "全国各地で建設が進むデータセンターをめぐって、一部の事業者と周辺住民の間で摩擦も起きる中、政府は住民からの懸念の声が上がる騒音や排熱などへの対応を強化していく方針です。データセンターの一部は騒音の規制…",
+          "publishedAt": "2026-12-16T22:03:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92723",
+          "title": "中部電 浜岡原発不正 元取締役に3160億円賠償求めよと株主請求",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92723",
+          "excerpt": "中部電力は、浜岡原子力発電所の審査で地震の想定に関するデータを改ざんしていた問題で、株主から勝野哲前会長ら3人の元取締役に対し、3100億円あまりの損害賠償を求める訴えを起こすよう請求を受けたと発表し…",
+          "publishedAt": "2026-12-16T21:57:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92678",
+          "title": "りそな銀行 マンション管理組合の口座番号など漏えい可能性",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92678",
+          "excerpt": "りそな銀行は、業者への支払いなどをネット上で行うマンションの管理組合向けのサービスが不正アクセスを受け、管理組合の担当者の氏名や登録した口座番号などの情報が漏えいした可能性があると明らかにしました。",
+          "publishedAt": "2026-12-16T19:24:51+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92657",
+          "title": "エヌビディア フアンCEOさらに多くの女性と関係の報道",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92657",
+          "excerpt": "アメリカの有力紙、「ニューヨーク・タイムズ」は、半導体大手「エヌビディア」のジェンスン・フアンCEOがこれまで明らかにしていた以外に複数の外国人女性と親密な関係にあったことを認めたと報じました。 連…",
+          "publishedAt": "2026-12-16T18:52:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92389",
+          "title": "ニデック 今年度の半期報告書提出も“お墨付き”得られず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92389",
+          "excerpt": "電子部品大手の「ニデック」は、不正会計問題の影響で提出が遅れていたことし9月までの半年間の財務諸表などをまとめた半期報告書を16日、国に提出しました。ただ、この半期報告書についても財務諸表をチェックす…",
+          "publishedAt": "2026-12-16T18:44:28+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+          "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+          "excerpt": "16日の東京外国為替市場、アメリカのFRB＝連邦準備制度理事会が来年以降も利上げを続けるという見方からドルを買って円を売る動きが出て円相場はドルに対して小幅に値下がりしました。",
+          "publishedAt": "2026-12-16T18:31:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92797",
+          "title": "アメリカ 民主党の議員グループ AI規制で“10の原則”公表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92797",
+          "excerpt": "アメリカの野党・民主党の議員グループは、AI開発をめぐり、安全性の審査を義務づけることなど、規制のあり方を定めた10の原則を公表しました。民主党が多数派となる1月からの新たな議会で、この原則に基づく規…",
+          "publishedAt": "2026-12-17T09:21:37+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92787",
+          "title": "タイの王太后火葬の儀に秋篠宮ご夫妻も参列",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92787",
+          "excerpt": "2025年亡くなったタイのシリキット王太后の火葬の儀が首都バンコクで行われ、タイ王室とも親交の深い秋篠宮ご夫妻も参列されました。",
+          "publishedAt": "2026-12-17T07:21:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
+          "title": "アメリカ4州がAI開発企業を提訴「安全性確認まで開発停止を」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
+          "excerpt": "アメリカ東部のロードアイランド州など4つの州は、16日、アメリカや中国のAI開発企業を相手取り、リスクの高いモデルについては安全性を確保する体制が整うまで開発や公開を停止するよう求める訴えを起こしまし…",
+          "publishedAt": "2026-12-17T07:09:59+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92763",
+          "title": "世界で拘束されている報道関係者341人 最多は中国の45人",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92763",
+          "excerpt": "報道の自由を守る活動をしている国際的なNPOは、2026年、世界で政府当局に拘束されている報道関係者は中国の45人を最多に少なくとも341人に上り、6年連続で300人を超えたと発表しました。ロシアで拘…",
+          "publishedAt": "2026-12-17T06:04:52+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92774",
+          "title": "ウクライナ 仏など開発の防空システム 来年早期に試験開始方針",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92774",
+          "excerpt": "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。",
+          "publishedAt": "2026-12-17T05:51:02+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92771",
+          "title": "ロシアとウクライナが捕虜交換 米特使は仲介継続の考え示す",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92771",
+          "excerpt": "ロシアとウクライナは16日、前日に続いて、大規模な捕虜交換を行い、現場を訪れたアメリカの特使は、和平の実現に向けて仲介を続けていく考えを示しました。",
+          "publishedAt": "2026-12-17T05:26:57+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92773",
+          "title": "英BBC受信料 全世帯支払いの新制度を導入へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92773",
+          "excerpt": "イギリス政府は、公共放送BBCの受信料について2028年からすべての世帯に支払いを義務づける新たな制度を導入する一方、金額を現在より引き下げる方針を発表しました。",
+          "publishedAt": "2026-12-17T04:54:00+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92768",
+          "title": "イラン軍当局者「近い将来 米艦艇に先制攻撃の可能性も」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92768",
+          "excerpt": "アメリカがイランに対する海上封鎖を続ける中、イラン軍の当局者は「近い将来、海上封鎖を行うアメリカの艦艇に先制攻撃が行われる可能性がある」などと述べ、アメリカ側を強くけん制しました。",
+          "publishedAt": "2026-12-17T04:49:28+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261217de92762",
+          "title": "高市首相 G20サミット出席を終えアメリカから帰国",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92762",
+          "excerpt": "アメリカを訪れてG20サミットに出席した高市総理大臣は、17日未明、帰国しました。",
+          "publishedAt": "2026-12-17T04:35:37+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92730",
+          "title": "上海と台北が交流フォーラム 中台の公式対話ない中で都市交流",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92730",
+          "excerpt": "中国と台湾の頼清徳政権との間で公式の対話が滞る中、それぞれの主要都市である上海と台北がフォーラムを開き、産業分野などでの協力を確認しました。",
+          "publishedAt": "2026-12-16T22:54:53+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92660",
+          "title": "米中首脳会談 日本 北朝鮮について意見交わされたか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92660",
+          "excerpt": "接近する二人。アメリカで米中首脳会談が開かれました。 日本や北朝鮮をめぐっても意見が交わされたということです。 一方で冷え込む日中関係。高市総理大臣は中国の習近平国家主席と短時間ことばを交わしまし…",
+          "publishedAt": "2026-12-16T22:33:13+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261216de92609",
+          "title": "韓国軍「北朝鮮が黄海に短距離の弾道ミサイルなど発射」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92609",
+          "excerpt": "韓国軍は、北朝鮮が16日夕方、朝鮮半島西側の黄海に向けて短距離の弾道ミサイルなど数発を発射したと発表しました。 韓国軍は日本やアメリカと情報の共有を進めているとしています。",
+          "publishedAt": "2026-12-16T22:21:56+09:00",
+          "fetchedAt": "2026-12-17T10:43:22+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

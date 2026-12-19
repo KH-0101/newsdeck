@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-20",
+  "runs": [
+    "2026-12-20T08:45:29+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+          "title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+          "excerpt": "本州の南を進む低気圧の影響で20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。気象庁は交通への影響に十分注意する…",
+          "publishedAt": "2026-12-20T06:23:09+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261220de94472",
+          "title": "【動画】関東甲信で大雪予報 東京23区で積雪か 気象予報士解説",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94472",
+          "excerpt": "本州の南を進む低気圧の影響で、20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。 20日の「おはよう日本」で放…",
+          "publishedAt": "2026-12-20T08:16:15+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
+          "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
+          "excerpt": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、逮捕された元自衛隊員らが、死亡した隊員に「訓練中のけがなどについて主催者側は責任を負わない」とする趣旨の「同意書」を…",
+          "publishedAt": "2026-12-20T05:41:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+          "title": "中国主導で設立「世界AI協力機構」運営開始",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+          "excerpt": "中国が主導して設立したAIの国際的な協力組織の運営が正式に始まり、王毅外相はAIの安全を保障する枠組みなどを共同で構築する必要性を訴えました。",
+          "publishedAt": "2026-12-20T06:52:26+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+          "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+          "excerpt": "20日から21日にかけて関東甲信や静岡県の山沿いを中心に大雪となるおそれがあることを受けて、一部の交通機関では運休などを予定しています。",
+          "publishedAt": "2026-12-20T08:20:24+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
+          "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
+          "excerpt": "18日、北海道東方沖を震源とする大地震があり、気象庁は千島海溝・日本海溝沿いでは巨大地震の発生する可能性がふだんより高まっているとして「北海道・三陸沖後発地震注意情報」を発表しています。日ごろからの備…",
+          "publishedAt": "2026-12-20T05:38:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+          "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+          "excerpt": "政府が新たな安全保障関連の3文書を決定したことについてアメリカ国務省は19日、「日米同盟を強化するうえで前向きな一歩だ」などとして歓迎する声明を出しました。",
+          "publishedAt": "2026-12-20T07:57:41+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94336",
+          "title": "【動画】Pickup NEWS（12月20日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94336",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-20T07:41:08+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94414",
+          "title": "福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94414",
+          "excerpt": "東京電力・福島第一原子力発電所の廃炉作業が続くなか、政府は廃炉を地元経済の発展につなげるため近く関係閣僚らによる会議を開き、新たな政策パッケージの議論を始める方針を固めました。廃炉作業向けのフィジカル…",
+          "publishedAt": "2026-12-20T07:27:08+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94400",
+          "title": "東京 杉並区 アパートで火事 男性1人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94400",
+          "excerpt": "19日、東京・杉並区の2階建てのアパートで火事があり、男性1人が病院に運ばれましたが、その後、死亡しました。警視庁は、死亡したのは1階に住む80代の男性とみて確認を進めるとともに、火事の原因を調べてい…",
+          "publishedAt": "2026-12-20T01:45:26+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94383",
+          "title": "熊本地震 八代市のボランティアセンターが年内最後の活動",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94383",
+          "excerpt": "ことし7月の熊本地震で大きな被害が出た熊本県八代市の災害ボランティアセンターは19日が年内最後の活動となり、被災した住宅の片づけなどが行われました。",
+          "publishedAt": "2026-12-20T05:28:59+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+          "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+          "excerpt": "検察庁がことし捜査にあたった脱税事件で、容疑者が生成AIを使ってねつ造したとみられる画像を自らの主張に沿う証拠として提出していたことが、関係者への取材でわかりました。 捜査段階で発覚したということで…",
+          "publishedAt": "2026-12-19T19:36:28+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94366",
+          "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94366",
+          "excerpt": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員は、長野県の松本駐屯地の中にある逮捕された自衛隊員の部屋に運び込まれていたことが分かりました。駐屯地では…",
+          "publishedAt": "2026-12-19T18:57:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+          "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+          "excerpt": "北朝鮮に拉致されその後、帰国を果たした蓮池薫さんが鳥取県で講演し、「拉致問題を風化させないという思いを共有してほしい」と話し被害者の帰国に向けた世論の後押しを求めました。",
+          "publishedAt": "2026-12-19T18:19:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94291",
+          "title": "情報との付き合い方のバランスを考えるコンテストの表彰式",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94291",
+          "excerpt": "さまざまな情報があふれる社会の中で、誤った情報などに惑わされず、バランスよく取り入れていくためのアイデアなどを募集したコンテストが19日、都内で開かれました。",
+          "publishedAt": "2026-12-19T16:16:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94281",
+          "title": "福島の除染土 秋田市の国の出先機関で再生利用の工事",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94281",
+          "excerpt": "東京電力福島第一原子力発電所の事故後に除染によって取り除かれた土の再生利用の工事が19日、秋田市の国の出先機関が入る合同庁舎で行われました。",
+          "publishedAt": "2026-12-19T15:16:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
+          "title": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
+          "excerpt": "19日午後、大阪・岸和田市の公園に車が突っ込み、39歳の女性がはねられて死亡しました。女性と一緒にいた4歳の女の子が近くのマンホールの内部に転落した状態で見つかり救助されましたが、命に別状はないという…",
+          "publishedAt": "2026-12-20T00:17:11+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94228",
+          "title": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94228",
+          "excerpt": "パイロットの訓練生や教官合わせて3人が搭乗し、愛媛県沖に墜落した小型機の機体が、事故の発生から9日目の19日、民間のサルベージ会社によって、引き揚げられました。",
+          "publishedAt": "2026-12-19T13:02:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94230",
+          "title": "年越し前に生活が苦しい人からの無料相談 弁護士などが支援",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94230",
+          "excerpt": "年越しを前に、物価高の影響などで生活が苦しい人からの相談に弁護士などが電話や対面で応じる全国一斉の相談会が行われています。",
+          "publishedAt": "2026-12-19T13:00:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
+          "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
+          "excerpt": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…",
+          "publishedAt": "2026-12-19T11:58:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
+          "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
+          "excerpt": "アメリカ商務省は、先端半導体の流出に関与したなどとしてAI関連の事業を手がける日本企業3社を含む、47の法人や個人を輸出規制の対象に追加したと明らかにしました。",
+          "publishedAt": "2026-12-19T19:58:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94297",
+          "title": "「トーハン」書籍通販サイト 会員約300万人の情報漏えい可能性",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94297",
+          "excerpt": "出版取り次ぎ大手の「トーハン」は、運営する書籍の通販サイトが不正アクセスを受け、サイトの会員、およそ300万人の情報が、漏えいした可能性があると発表しました。",
+          "publishedAt": "2026-12-19T16:23:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94293",
+          "title": "「ドン・キホーテ」など展開の会社 顧客74万件余の情報漏えい",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94293",
+          "excerpt": "「ドン・キホーテ」などを展開する「パン・パシフィック・インターナショナルホールディングス」は、グループ会社が運営するサービスのサーバーに外部からの不正アクセスを受け、顧客の総数で74万8000件あまり…",
+          "publishedAt": "2026-12-19T16:17:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
+          "title": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
+          "excerpt": "アメリカのトランプ政権は4400人を超えるアフリカのソマリアからの難民について「アメリカの外交政策に重大な悪影響を及ぼす」として国外退去の対象とすることを明らかにしました。 難民を支援する団体は「残…",
+          "publishedAt": "2026-12-20T08:31:52+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+          "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+          "excerpt": "ルーマニア沖の黒海であわせて3隻の商船が無人機による攻撃を受け、1人が行方不明になっていて、ルーマニアの大統領はロシアによる攻撃だったとして非難しました。",
+          "publishedAt": "2026-12-20T06:11:30+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94294",
+          "title": "日本と中央アジアの法相らが初会合 法の支配など維持で一致",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94294",
+          "excerpt": "日本と中央アジア5か国の法務大臣らによる初めての会合が都内で開かれ、法務・司法分野での協力関係を強化することを通じて、法の支配や基本的人権の尊重といった共有の価値を維持していくことなどで一致しました。",
+          "publishedAt": "2026-12-19T16:18:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+          "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+          "excerpt": "アメリカのトランプ大統領は韓国のイ・ジェミョン（李在明）大統領と会談し、韓国に対するアメリカの貿易赤字などに不満を示した上で、韓国に駐留するアメリカ軍について「よい解決策がみつかればよいが、そうでなけ…",
+          "publishedAt": "2026-12-19T15:11:48+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94204",
+          "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94204",
+          "excerpt": "北朝鮮の朝鮮労働党の重要会議、中央委員会総会がキム・ジョンウン（金正恩）総書記の出席のもと、18日始まり、核戦力の強化に向けた追加措置などが協議される見込みです。",
+          "publishedAt": "2026-12-19T12:06:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261219de94179",
+          "title": "国連安保理 暫定的な事務総長を選出する方針を決定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94179",
+          "excerpt": "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…",
+          "publishedAt": "2026-12-19T10:09:00+09:00",
+          "fetchedAt": "2026-12-20T08:45:29+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

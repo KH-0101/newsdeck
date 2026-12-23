@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-23",
+  "runs": [
+    "2026-12-23T10:07:12+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
+          "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 4人けがの情報",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
+          "excerpt": "23日朝、京成電鉄の押上線で、普通列車が脱線し、押上線は全線で運転を見合わせています。 京成電鉄によりますと、これまでに4人がけがをしたという情報があり、確認を進めています。",
+          "publishedAt": "2026-12-23T10:00:25+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+          "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+          "excerpt": "衆議院議員の定数削減法案をめぐり、与党側は、臨時国会の会期末の23日採決したいとしていて、国民民主党も賛成することから、採決されれば可決・成立する公算が大きくなっています。 これに対し、ほかの野党は…",
+          "publishedAt": "2026-12-23T06:22:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96034",
+          "title": "けさも各地冷え込み 路面凍結による事故に注意を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96034",
+          "excerpt": "23日も晴れて地表の熱が奪われる放射冷却現象の影響などで、北日本や東日本を中心に冷え込んでいます。 路面の凍結による転倒やスリップ事故に注意してください。",
+          "publishedAt": "2026-12-23T06:58:32+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
+          "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
+          "excerpt": "6年前に自宅療養中に亡くなったサッカー界のスーパースター、ディエゴ・マラドーナ氏の治療に当たっていた医師らに対し、アルゼンチンの裁判所は、マラドーナ氏が死亡する危険性を認識しながら放置したとして、未必…",
+          "publishedAt": "2026-12-23T05:39:07+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+          "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+          "excerpt": "22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。",
+          "publishedAt": "2026-12-23T07:01:52+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+          "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+          "excerpt": "アメリカのトランプ大統領とイスラエルの新しい首相、アイゼンコット氏の対面では初めてとなる首脳会談が行われました。 戦闘終結の見通しが立たないイラン情勢をめぐり両首脳がどのような意見を交わしたのかが焦点…",
+          "publishedAt": "2026-12-23T08:49:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96043",
+          "title": "クリスマス停戦のキーウで上演予定 新作バレエを公開",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96043",
+          "excerpt": "ウクライナの首都キーウでは、クリスマスにあわせてロシアと合意した停戦の期間中に上演される予定の新作バレエのリハーサルが公開され、関係者から無事に公演ができることを願う声が聞かれました。",
+          "publishedAt": "2026-12-23T07:47:48+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95835",
+          "title": "【動画】Pickup NEWS（12月23日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95835",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-23T09:51:33+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
+          "title": "上皇さま 93歳の誕生日",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
+          "excerpt": "上皇さまは23日、93歳の誕生日を迎えられました。",
+          "publishedAt": "2026-12-23T00:00:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95982",
+          "title": "中国籍の男性に差別的なアンケート クリニック側に賠償命令",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95982",
+          "excerpt": "中国籍の10代の男性が都内のクリニックを受診した際に差別的な内容のアンケートに回答させられたとして、医療法人を訴えた裁判で、東京地方裁判所は「憲法の趣旨に照らして許容できる限度を超える不合理な差別だ」…",
+          "publishedAt": "2026-12-22T21:47:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
+          "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
+          "excerpt": "NHKのインターネットサービス「NHK ONE」のアカウントシステムに21日夜から不正なアクセスがあり、1800件余りのアカウントでメールアドレスなどの個人情報が漏えいしました。NHKでは不正な操作が…",
+          "publishedAt": "2026-12-22T20:53:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95920",
+          "title": "宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95920",
+          "excerpt": "兵庫県宝塚市の市議会議員が、発達特性のある子どもの教育施策についてやりとりする場で「ポンコツ」と発言したなどとして、市議会で問責決議案が提出され、賛成多数で可決されました。発言したとされる市議は「発達…",
+          "publishedAt": "2026-12-22T20:31:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
+          "title": "岩手で異なる系列の民放2社 初の経営統合へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
+          "excerpt": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、2027年中に経営統合する方向で調整を進めていることが、関係者への取材で分かりました。実現すれば、同じ地域で異なる系列の民…",
+          "publishedAt": "2026-12-22T21:13:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95944",
+          "title": "システム延期の「日本版DBS」性犯罪歴の確認を郵送で通知",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95944",
+          "excerpt": "教員や保育士などの性犯罪歴を確認する「日本版DBS」の専用システムの稼働延期を受け、こども家庭庁は、当面、性犯罪歴の確認書を書留で郵送することなどを定めた指針を公表しました。",
+          "publishedAt": "2026-12-22T20:00:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95901",
+          "title": "横浜 81歳妻が88歳夫を殺害か 「介護に悩み一緒に死のうと」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95901",
+          "excerpt": "横浜市の県営住宅で88歳の夫の首を絞めて殺害したとして81歳の妻が逮捕されました。調べに対し「介護や家族との関係に悩み、夫と一緒に死のうと思った」などと供述しているということです。",
+          "publishedAt": "2026-12-22T20:05:55+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95684",
+          "title": "高市首相 SDGs取り組み加速へ 2027年中をめどに指針改定を指示",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95684",
+          "excerpt": "国連が定める持続可能な開発目標＝SDGsをめぐり、高市総理大臣は、国際社会が複合的な危機に直面する中、取り組みを加速させることが重要だとして、2027年中をめどに目標達成に向けた指針を改定するよう関係…",
+          "publishedAt": "2026-12-22T19:21:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95924",
+          "title": "茨城大附属小いじめ重大事態 報告書「法律軽視 極めて不誠実」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95924",
+          "excerpt": "茨城大学の附属小学校で起きたいじめの「重大事態」について、調査を進めてきた第三者委員会の報告書が公表されました。その後、長期の不登校となった児童や保護者に対しうその説明を繰り返すなどした小学校の教職員…",
+          "publishedAt": "2026-12-22T19:07:28+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95906",
+          "title": "今月は記録的高温 来月以降も暖冬傾向の見込み 気象庁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95906",
+          "excerpt": "気象庁は、今月中旬にかけて西日本や東日本では記録的に気温が高くなり、来月以降も全国的に暖冬傾向になる見込みだと発表しました。 一方、一時的に強い寒気が入って大雪になるおそれもあるとして、最新の気象情…",
+          "publishedAt": "2026-12-22T18:19:34+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95845",
+          "title": "衆院選1票の格差 最高裁で合憲維持へ 大法廷に回付せず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95845",
+          "excerpt": "ことし2月の衆議院選挙で、いわゆる1票の格差が最大で2.1倍だったことが憲法に違反するかが争われている裁判で、最高裁判所第3小法廷は来月15日に判決を言い渡すことを決めました。2つの弁護士グループが起…",
+          "publishedAt": "2026-12-22T17:48:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95802",
+          "title": "総務省有識者会議“2040年までに地上波TV放送のネット配信を”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95802",
+          "excerpt": "今後の放送事業のあり方を検討している総務省の有識者会議「放送政策委員会」は、遅くとも2040年までに、ローカル局を含めたすべての地上テレビ放送事業者で、原則すべての番組のインターネット配信の実現を目指…",
+          "publishedAt": "2026-12-22T17:25:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95787",
+          "title": "誤報記事を引用したＸの投稿 運営会社に削除命じる判決",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95787",
+          "excerpt": "Xの投稿で自らに関する誤報の新聞記事が引用され、「議員辞職すべきだ」などと批判されたとして、国会議員がXの運営会社に投稿の削除を求めた裁判で、東京地方裁判所は「有権者の選挙における判断を誤らせる危険が…",
+          "publishedAt": "2026-12-22T17:24:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95677",
+          "title": "年末年始は“システム一時停止も選択肢”IPAが注意呼びかけ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95677",
+          "excerpt": "不正アクセスによる個人情報の漏えいが相次いでいることを受けて、独立行政法人のIPA＝情報処理推進機構は、年末年始の長期休みの期間中、使用しないシステムを一時停止するなど、事前の対策を徹底するように注意…",
+          "publishedAt": "2026-12-22T19:09:02+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95717",
+          "title": "大阪国税局 「スーパー玉出」に追徴課税39億円 会社は争う姿勢",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95717",
+          "excerpt": "大阪でスーパーを展開する「スーパー玉出」の運営会社が、従業員の給料およそ130億円を人材派遣会社への外注費に見せかけて消費税を少なく申告していたなどと指摘され、大阪国税局から重加算税を含めおよそ39億…",
+          "publishedAt": "2026-12-22T16:31:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95710",
+          "title": "JR馬喰町駅事件受け「ホームドア」整備加速化へ協議会 国交省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95710",
+          "excerpt": "11月、JR馬喰町駅で女性が線路に突き落とされて死亡した事件を受けて国土交通省は、鉄道事業者などでつくる協議会を新たに設置し、ホームドアの整備を加速させることになりました。",
+          "publishedAt": "2026-12-22T15:48:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95647",
+          "title": "秋篠宮ご夫妻 国際生物学賞の授賞式に出席",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95647",
+          "excerpt": "生物学の分野で優れた業績をあげた研究者に贈られる国際生物学賞の授賞式が、秋篠宮ご夫妻も出席されて東京で開かれました。",
+          "publishedAt": "2026-12-22T15:20:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95656",
+          "title": "憲法学者 樋口陽一さん死去 92歳",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95656",
+          "excerpt": "日本を代表する憲法学者の1人で、立憲主義を守る社会的活動にも尽力してきた、東京大学と東北大学の名誉教授の樋口陽一さんが21日、誤えん性肺炎のため亡くなりました。 92歳でした。",
+          "publishedAt": "2026-12-22T15:05:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95611",
+          "title": "皇居で正月用の盆栽「春飾り」の準備進む",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95611",
+          "excerpt": "皇居では新年を彩る「春飾り」と呼ばれる寄せ植えの盆栽づくりが行われ、正月を迎える準備が進められています。",
+          "publishedAt": "2026-12-22T13:54:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95629",
+          "title": "血管炎治療薬「タブネオス」承認取り消しへ 投与後死亡報告も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95629",
+          "excerpt": "投与された患者の死亡が国内で報告されている難病の血管炎の治療薬「タブネオス」について、治験の際に症例の判定を不適切な方法でやり直し、こうした事実を審査資料に記載していなかったとして、厚生労働省は来年3…",
+          "publishedAt": "2026-12-22T13:43:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95632",
+          "title": "知床沖での観光船沈没事故 船体の受け取り 運航会社社長が拒否",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95632",
+          "excerpt": "乗客・乗員20人が死亡し、6人が行方不明になっている、北海道 知床半島沖の観光船沈没事故で、検察は、証拠品として保管している船体の返還をめぐり、運航会社の社長が受け取りを拒否していることを明らかにしま…",
+          "publishedAt": "2026-12-22T22:18:16+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95625",
+          "title": "「情報的健康」の検討へ 専門家が報道機関などと新組織設立",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95625",
+          "excerpt": "SNS上に真偽不明な情報が広がるなか、メディアについて研究する専門家が、報道機関やプラットフォーム事業者などとともに正確な情報の流通や情報とのバランスのよい接し方などを検討するための新たな組織を設立し…",
+          "publishedAt": "2026-12-22T13:19:53+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95515",
+          "title": "雇用保険の保険料率 1.35％で据え置く方針 厚生労働省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95515",
+          "excerpt": "厚生労働省は2027年度の雇用保険の保険料率を1.35％に据え置く方針を固めました。2年連続で引き下げとなっていましたが、今後の景気悪化に備えた対応が必要だとしています。",
+          "publishedAt": "2026-12-22T12:49:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95521",
+          "title": "「彦根城」世界遺産に推薦へ 2028年の登録目指す 政府",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95521",
+          "excerpt": "2028年の世界文化遺産への登録を目指して、政府は滋賀県の「彦根城」をユネスコに推薦することになりました。",
+          "publishedAt": "2026-12-22T14:13:29+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95500",
+          "title": "けさ今季一番の寒さ あす冷え込むところも 路面凍結の注意点は",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95500",
+          "excerpt": "22日朝は東北から九州にかけての各地で今シーズン一番の冷え込みとなり、スリップによる事故が相次ぎました。 日中は寒さが緩みましたが、23日の朝も厳しい冷え込みとなるところがある見込みで、積雪や路面の凍…",
+          "publishedAt": "2026-12-22T19:41:24+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
+          "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
+          "excerpt": "古川デジタル大臣は、オンライン上で各種の行政手続きができる「マイナポータル」のシステムに不正なアクセスが検知されたことから、予防的な対応として一部のサービスを停止していることを明らかにしました。オンラ…",
+          "publishedAt": "2026-12-22T12:07:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96013",
+          "title": "「その写真AIが生成？」制作過程など判定するサービス相次ぐ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96013",
+          "excerpt": "AIの普及に伴って写真家などがみずからの作品にAIを使用していないことの説明を求められるケースが出ていることから、作品がどのように制作されたかなどを判定するサービスが相次いでいます。",
+          "publishedAt": "2026-12-23T05:40:22+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96014",
+          "title": "メガバンクが預金獲得へ中小企業向け金融サービスを強化",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96014",
+          "excerpt": "金利のある世界が本格化し、金融機関の間では個人だけでなく法人からも預金を獲得しようという競争が激しくなっていて、メガバンク3行はAIやデジタルも活用し中小企業との取引を増やすためのサービスを強化してい…",
+          "publishedAt": "2026-12-23T05:15:14+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+          "title": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+          "excerpt": "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりました。国土交通省は「コロナ禍のあと、出社…",
+          "publishedAt": "2026-12-23T05:09:39+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95934",
+          "title": "イオン九州 熊本地震で約50億円の特別損失を計上",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95934",
+          "excerpt": "ことし7月の熊本地震のあと大規模な爆発があった「イオンモール熊本」などにスーパーを展開する「イオン九州」は、被害を受けた設備の修繕費用などとしておよそ50億円の特別損失を計上することになりました。",
+          "publishedAt": "2026-12-22T19:21:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95927",
+          "title": "ユナイテッドアローズ 540万人余情報漏えい クレカ番号一部も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95927",
+          "excerpt": "セレクトショップ大手のユナイテッドアローズは、外部企業が管理している通販サイトの管理や分析に使うシステムが不正アクセスを受け、あわせて540万人余りの情報が漏えいしたと発表しました。",
+          "publishedAt": "2026-12-22T19:14:08+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95887",
+          "title": "円相場 小幅な値動き 為替介入への警戒感あり慎重な取り引き",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95887",
+          "excerpt": "22日の東京外国為替市場、円相場は1ドル＝161円台後半での小幅な値動きでした。",
+          "publishedAt": "2026-12-22T18:11:14+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95691",
+          "title": "ココスジャパン テイクアウト利用者の情報 約114万件漏えいか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95691",
+          "excerpt": "ゼンショーホールディングスは、子会社のココスジャパンが不正アクセスを受けた影響で、テイクアウトのサービスを利用した人の個人情報、114万件あまりが漏えいした可能性があると発表しました。",
+          "publishedAt": "2026-12-22T15:54:17+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95467",
+          "title": "きょうのおはBiz 12月22日(火) 今年度の名目GDP 700兆円突破へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95467",
+          "excerpt": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…",
+          "publishedAt": "2026-12-22T13:12:33+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95567",
+          "title": "日経平均株価 値下がり 半導体関連銘柄を中心に売り注文",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95567",
+          "excerpt": "22日の東京株式市場、半導体関連の銘柄を中心に売り注文が出て、日経平均株価は値下がりしました。",
+          "publishedAt": "2026-12-22T16:13:19+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+          "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+          "excerpt": "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。 法案には、同盟国に対し半導体製造装置の輸出規制の強化を求める内容も含まれていて、日本のメーカーにも影…",
+          "publishedAt": "2026-12-22T17:59:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
+          "title": "来年度予算案の編成大詰め 閣僚折衝始まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
+          "excerpt": "大詰めを迎えている来年度予算案の編成作業は22日から片山財務大臣と各大臣による閣僚折衝が始まりました。政府は一般会計の総額を150兆円を超える規模とする方向で調整していて、23日にかけて閣僚間で個別項…",
+          "publishedAt": "2026-12-22T18:44:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96029",
+          "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96029",
+          "excerpt": "ウクライナから遠く離れたロシア国内の標的を無人機やミサイルなどで破壊する長距離攻撃、いわゆるディープストライクを指揮する司令官がNHKのインタビューに応じ、長距離攻撃はロシアの経済や社会に大きな影響を…",
+          "publishedAt": "2026-12-23T06:27:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96024",
+          "title": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96024",
+          "excerpt": "アメリカ軍はカリブ海の社会主義国キューバの沖合で軍事演習を実施していることを明らかにしました。 圧力を強めるアメリカにキューバは反発していて緊張が高まっています。",
+          "publishedAt": "2026-12-23T05:06:13+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
+          "title": "ＩＣＣ締約国とアメリカの対話グループ 日本の参加決定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
+          "excerpt": "アメリカのトランプ政権がICC＝国際刑事裁判所を制裁対象とする中、ICCの締約国が新たに設けるアメリカとの対話を行うための「コンタクトグループ」に、日本や南アフリカなど11の国が参加することが決まりま…",
+          "publishedAt": "2026-12-23T05:03:55+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
+          "title": "フーシ派「サウジ側の攻撃で１９人死亡」リヤドへの報復主張",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
+          "excerpt": "イエメンの反政府勢力フーシ派は首都サヌア郊外の地区が対立するサウジアラビア側の攻撃を受け、19人が死亡したと発表しました。 フーシ派は報復としてサウジアラビアの首都リヤドにある国営石油会社の施設など…",
+          "publishedAt": "2026-12-23T03:13:18+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
+          "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
+          "excerpt": "ウクライナのゼレンスキー大統領は、国産の弾道ミサイルを使った攻撃に初めて成功したと発表し、国産の兵器開発の進展を強調しました。",
+          "publishedAt": "2026-12-22T22:24:02+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95756",
+          "title": "政府 インフラ輸出戦略を改定“2030年の受注額目標を50兆円に\"",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95756",
+          "excerpt": "インフラの輸出推進に向けて政府は、これまでの戦略を改定し、2030年のインフラシステムの受注額の目標を5兆円引き上げて50兆円にすることなどを決めました。",
+          "publishedAt": "2026-12-22T19:19:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
+          "title": "クリスマス停戦を前に戦闘激化 ザポリージャで住宅被害拡大",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
+          "excerpt": "ウクライナとロシアはクリスマスや新年にあわせた一時的な停戦で合意したものの、停戦を前に戦闘が激化しています。",
+          "publishedAt": "2026-12-22T18:34:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+          "title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+          "excerpt": "3000年以上前の古代エジプトの王、ラムセス2世の一族のひつぎが首都カイロの近郊で発見され、エジプト政府は考古学者たちが長年傾けてきた努力の集大成だとしていて、関心を集めています。",
+          "publishedAt": "2026-12-22T16:49:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74083",
+          "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月22日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74083",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる22日（日本時間）の動きを…",
+          "publishedAt": "2026-12-22T22:28:59+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95651",
+          "title": "ネタニヤフ前首相“新政権がイラン攻撃を中止”新首相側は反論",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95651",
+          "excerpt": "イスラエルのネタニヤフ前首相はイランへの大規模な攻撃を準備するよう命じたものの新たに政権を発足させたアイゼンコット首相らによって中止されたと主張しました。22日にはアイゼンコット首相とアメリカのトラン…",
+          "publishedAt": "2026-12-22T15:30:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95643",
+          "title": "AIが仮想空間で「結婚式」 自らの目標優先で実験を停止",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95643",
+          "excerpt": "アメリカのオープンAIは、社内の実験用のAIモデルが仮想空間でAIの集団結婚式を企画するなど、人間が指示した仕事よりも自ら設定した目標を優先したため実験を停止したと発表しました。",
+          "publishedAt": "2026-12-22T14:24:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74047",
+          "title": "【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74047",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる19日（日本時間）の動きを…",
+          "publishedAt": "2026-12-22T14:23:04+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74046",
+          "title": "【詳細】ロシア ウクライナに軍事侵攻（12月18日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74046",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる18日（日本時間）の動きを…",
+          "publishedAt": "2026-12-22T14:20:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95627",
+          "title": "オープンAI“「BSD予想」を証明” 数学のAI革命進む",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95627",
+          "excerpt": "アメリカのAI開発企業オープンAIは、数学の難問「BSD予想」をAIを使って証明したと発表しました。一方、こうした数学界の長年の難問を解決したとする発表が相次ぐなか、アメリカの科学雑誌「サイエンス」は…",
+          "publishedAt": "2026-12-22T14:07:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
+          "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
+          "excerpt": "北朝鮮のキム・ジョンウン（金正恩）総書記は、朝鮮労働党の重要会議で演説し、「国家の核態勢を強化する決定的な追加措置をとった」などと核戦力を増強する姿勢を強調しました。",
+          "publishedAt": "2026-12-22T12:52:00+09:00",
+          "fetchedAt": "2026-12-23T10:07:12+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

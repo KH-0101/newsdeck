@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-27",
+  "runs": [
+    "2026-12-27T09:24:49+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
+          "title": "【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
+          "excerpt": "上空の強い寒気の影響で27日朝は、東日本から西日本の日本海側を中心に雪が強まっています。27日夜にかけては日本海側では発達した雪雲が流れ込んで大雪となるおそれがあり、気象庁は車の立往生など交通への影響…",
+          "publishedAt": "2026-12-27T06:03:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98377",
+          "title": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98377",
+          "excerpt": "大雪のため、JR北海道の列車の運行は27日も影響が続く見通しです。また、関西も鉄道や空の便など、交通への影響が続いています。",
+          "publishedAt": "2026-12-27T07:37:29+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
+          "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
+          "excerpt": "26日、新潟県湯沢町の道路脇の側溝で、3歳の男の子が意識不明の状態で倒れているのが見つかり、死亡が確認されました。男の子は、幼稚園のスキーキャンプのため、神奈川県から訪れていて、現場近くで雪遊びをした…",
+          "publishedAt": "2026-12-27T05:00:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
+          "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
+          "excerpt": "若者の薬の過剰摂取＝オーバードーズが深刻な問題となる中、当事者を長期的に支援する民間の新たなプログラムが始まりました。",
+          "publishedAt": "2026-12-27T08:37:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
+          "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
+          "excerpt": "名古屋市中心部の路上で腕時計の買い取り業者が狙われた連続強盗事件で、被害者を現場に呼び出した人物は実在する人になりすましてスイスの高級腕時計の買い取りを持ちかけ、1億円以上の現金を持参するよう求めてい…",
+          "publishedAt": "2026-12-27T05:22:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98336",
+          "title": "福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98336",
+          "excerpt": "福岡県議会の正副議長ポストをめぐり金銭授受が指摘されている問題で、自民党県議団で強い影響力があったとされる原口剣生議員と松本國寛議員に対し、近く辞職勧告決議案が提出されることになりました。",
+          "publishedAt": "2026-12-27T06:06:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+          "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+          "excerpt": "能登半島地震の影響で、石川県の能登地方では観光地の被災や宿泊施設の休業などが相次ぎ、2025年の観光客の数は、地震前のおよそ6割にとどまりました。こうした中、能登地方を代表する観光地、石川県七尾市の和…",
+          "publishedAt": "2026-12-27T08:13:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98270",
+          "title": "【動画】Pickup NEWS（12月27日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98270",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-27T07:13:20+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
+          "title": "JR横須賀線 運転再開 大船～逗子",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
+          "excerpt": "JR東日本によりますと、横須賀線は、人身事故の影響で大船駅と逗子駅の間の上下線で運転を見合わせていましたが、午前8時5分に運転を再開しました。",
+          "publishedAt": "2026-12-27T08:17:42+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
+          "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
+          "excerpt": "26日夜遅く、福島県いわき市で住宅1棟が全焼する火事があり、焼け跡から2人が遺体で見つかりました。火事のあと、この家に住む70代の兄弟と連絡が取れなくなっていて、警察が遺体の身元の確認を進めています。",
+          "publishedAt": "2026-12-27T04:26:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+          "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+          "excerpt": "26日の大雪の影響で、北海道の新千歳空港では、乗る予定の便が欠航になるなどした利用客が、空港内で一夜を過ごしました。",
+          "publishedAt": "2026-12-27T05:14:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+          "title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+          "excerpt": "富山県のスーパーで生きた状態で売られていた「ホテイウオ」という魚が、SNSの投稿をきっかけに注目されたことで、近くの水族館に引き取られることになり、その愛らしい姿が人気を集めています。",
+          "publishedAt": "2026-12-26T23:59:16+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
+          "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
+          "excerpt": "旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。",
+          "publishedAt": "2026-12-26T20:41:45+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
+          "title": "新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
+          "excerpt": "26日午後、新潟県湯沢町の道路脇の側溝で男の子が意識不明の状態で倒れているのが見つかり、病院に運ばれましたが、その後、死亡が確認されました。警察によりますと、男の子は横浜市から幼稚園のキャンプで訪れて…",
+          "publishedAt": "2026-12-26T21:06:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
+          "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
+          "excerpt": "能登半島地震からまもなく3年となります。「災害関連死」では、介護施設で体調が悪化した事例が多く確認されていますが、専門家が被災した介護施設を調査したところ発災後に亡くなった人の割合が発災前と比べておよ…",
+          "publishedAt": "2026-12-26T18:10:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
+          "title": "シベリア抑留最後の引き揚げから70年 体験者や遺族がイベント",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
+          "excerpt": "70年前の12月26日、旧ソ連などに抑留され、酷寒の地で強制労働を強いられたシベリア抑留の最後の引き揚げ船が帰還しました。 都内では、抑留体験者や遺族が参加してシベリア抑留の実態解明など今も残る課題に…",
+          "publishedAt": "2026-12-26T17:58:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98130",
+          "title": "「ドン・キホーテ」の商品 ポイント不正入手し詐取か 9人逮捕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98130",
+          "excerpt": "ディスカウントストア大手「ドン・キホーテ」などで使えるポイントを不正に手に入れてあわせておよそ300万円分の商品をだまし取ったなどとして中国籍の男女9人が逮捕されました。 警視庁は、ポイントを店側の…",
+          "publishedAt": "2026-12-26T17:30:25+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98062",
+          "title": "幕別町で除雪車にはねられ83歳女性死亡 雪かき中か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98062",
+          "excerpt": "26日早く、北海道の幕別町の町道で雪かきをしていたとみられる83歳の女性が大型の除雪車にはねられて死亡しました。",
+          "publishedAt": "2026-12-26T16:17:05+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98042",
+          "title": "名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98042",
+          "excerpt": "名古屋市中心部の路上で腕時計買い取り販売会社の社員などが2日続けて襲われた連続強盗事件で、被害にあった2社は事前にSNSで買い取りの依頼を受けて呼び出されていましたが、同じ名前の人物が別の会社にも事件…",
+          "publishedAt": "2026-12-26T12:10:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+          "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+          "excerpt": "日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。 日本と海外の国立公園が提携を結ぶのは初めてで、自然の…",
+          "publishedAt": "2026-12-26T16:20:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+          "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+          "excerpt": "ウクライナでは、ロシアとの一時的な停戦の期間が終了したあと、首都キーウなどが攻撃を受けました。ゼレンスキー大統領は、ロシアが年末に向けて大規模攻撃を準備しているという認識を示し、事態の悪化を防ぐため、…",
+          "publishedAt": "2026-12-27T05:09:38+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98140",
+          "title": "インド洋大津波22年 最大の被災地で祈り",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98140",
+          "excerpt": "日本人を含む22万人以上が犠牲になった2004年のインド洋大津波から26日で22年となり、最大の被災地となったインドネシアのアチェ州では祈りがささげられました。",
+          "publishedAt": "2026-12-26T16:29:31+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
+          "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
+          "excerpt": "クリスマスにあわせたロシアとウクライナの一時的な停戦の期間が日本時間の26日朝終了し、1時間後にはウクライナの首都キーウが攻撃されて1人が死亡しました。",
+          "publishedAt": "2026-12-26T18:19:00+09:00",
+          "fetchedAt": "2026-12-27T09:24:49+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

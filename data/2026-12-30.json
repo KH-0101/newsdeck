@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-30",
+  "runs": [
+    "2026-12-30T10:47:39+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99379",
+          "title": "JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99379",
+          "excerpt": "JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …",
+          "publishedAt": "2026-12-30T10:04:17+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+          "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+          "excerpt": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、集まりを主催した元自衛隊員が「隊員を青森県に連れて帰るまでの間に知り合いの医師資格を持つ自衛隊関係者に電話で相談し、…",
+          "publishedAt": "2026-12-30T05:21:17+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
+          "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
+          "excerpt": "30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…",
+          "publishedAt": "2026-12-30T07:11:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+          "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+          "excerpt": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。",
+          "publishedAt": "2026-12-30T09:24:01+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+          "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+          "excerpt": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…",
+          "publishedAt": "2026-12-30T05:36:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+          "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+          "excerpt": "NATO＝北大西洋条約機構の加盟国でロシアの無人機やミサイルの侵入が相次いでいる問題で、ポーランドの首相は、ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしていると非難しました。",
+          "publishedAt": "2026-12-30T09:42:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+          "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+          "excerpt": "ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげました。",
+          "publishedAt": "2026-12-30T10:13:35+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99298",
+          "title": "【動画】Pickup NEWS（12月30日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99298",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-30T06:48:51+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99351",
+          "title": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99351",
+          "excerpt": "高レベル放射性廃棄物、いわゆる「核のごみ」の文献調査の実施に伴う交付金について、東京・小笠原村は新たなごみ処理施設の整備などに活用する方針を明らかにしました。",
+          "publishedAt": "2026-12-30T05:49:36+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99349",
+          "title": "東京都内の救急出動件数 過去最多を更新",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99349",
+          "excerpt": "東京消防庁の救急隊のことしの出動件数が96万9000件を超え、過去最多となったことが分かりました。 東京消防庁は出動が増えると現場への到着が遅れ、救える命が救えなくなるおそれもあるとして救急車の適正…",
+          "publishedAt": "2026-12-30T05:38:37+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
+          "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
+          "excerpt": "つきまとい行為などから発展するストーカー被害を防ごうと、警察庁は命令に従わず行為を繰り返すなどした一定の加害者に「再犯防止プログラム」の受講を義務づける方向で検討を進めていて、来年度の予算案にプログラ…",
+          "publishedAt": "2026-12-30T05:28:28+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
+          "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
+          "excerpt": "29日午後、兵庫県尼崎市の駅前の路上で、腕時計の買い取りに訪れていた男性が車の中に置いていた、現金およそ4500万円の入った紙袋を2人の男に目の前で持ち去られ、警察は窃盗事件として捜査しています。",
+          "publishedAt": "2026-12-30T05:31:24+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99277",
+          "title": "年末年始 孤独や不安抱える人などの無料電話相談 内閣府が実施",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99277",
+          "excerpt": "年末年始にあわせて、内閣府は、孤独や不安を抱える人や長引く物価高で生活が苦しい人の相談に無料で応じる電話相談を行っています。",
+          "publishedAt": "2026-12-29T18:00:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99267",
+          "title": "愛知 小牧 強盗傷害事件 運転手役を勧誘か 20歳の知人起訴",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99267",
+          "excerpt": "先月、愛知県小牧市の住宅で80代の女性が殴られて財布が奪われ、仙台市の中高生らが逮捕された事件で、強盗傷害などの罪で起訴された車の運転手役を事件に勧誘したとして、20歳の男の被告が窃盗ほう助などの罪で…",
+          "publishedAt": "2026-12-29T17:44:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99248",
+          "title": "選挙中のSNS偽情報対策 指針施行へ 専門家“実効性確保を”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99248",
+          "excerpt": "来年春の統一地方選挙を前に、選挙期間中のSNSによる偽情報の拡散などへの対策の指針が施行されます。 専門家は、具体的な措置がSNSの運営事業者に委ねられていることから、取り組みに差が出かねず実効性を…",
+          "publishedAt": "2026-12-29T16:19:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99249",
+          "title": "1997年の大阪夫婦強盗殺人事件 84歳の死刑囚が死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99249",
+          "excerpt": "1997年に大阪・堺市で知り合いの夫婦を殺害して現金を奪ったとして強盗殺人などの罪に問われ死刑が確定していた84歳の死刑囚が、29日朝、死亡しました。",
+          "publishedAt": "2026-12-29T16:07:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99246",
+          "title": "北海道 釧路 年の瀬を迎えた市場 サケ不漁でもにぎわう",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99246",
+          "excerpt": "記録的なサケの不漁でイクラなどが高騰する中、北海道釧路市の市場では、正月用の食材を手ごろな価格で買おうと訪れる人たちでにぎわっています。",
+          "publishedAt": "2026-12-29T15:57:10+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+          "title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+          "excerpt": "漫画やアニメなどの愛好家たちが自ら制作した作品を出展する日本最大規模のイベント「コミックマーケット」が29日から東京・江東区で始まり、大勢の人でにぎわっています。",
+          "publishedAt": "2026-12-29T14:30:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99225",
+          "title": "寺や神社を災害時の避難所に 国や宗教界など連携 協議会設立",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99225",
+          "excerpt": "全国におよそ18万ある宗教法人の寺や神社などの施設を災害時の避難所として活用しようと、国や宗教界などが連携を進めるための協議会が設立されました。",
+          "publishedAt": "2026-12-29T14:07:41+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99228",
+          "title": "仙台臨海鉄道 貨物専用路線で列車脱線 運輸安全委が調査へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99228",
+          "excerpt": "29日昼前、仙台市の貨物専用の路線で列車が脱線する事故がありました。けが人はなく、国の運輸安全委員会が事故の原因を調べることにしています。",
+          "publishedAt": "2026-12-29T19:18:09+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99212",
+          "title": "愛知の山中に女性の遺体 交際相手が遺棄か 逮捕へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99212",
+          "excerpt": "今月、恐喝未遂の疑いで逮捕された40代の男の容疑者の説明に基づいて警察が愛知県の山中を捜索したところ、女性の遺体が見つかったことが捜査関係者への取材で分かりました。警察は、行方が分からなくなっていた県…",
+          "publishedAt": "2026-12-29T13:28:14+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
+          "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
+          "excerpt": "小学館は、自社で運営する「小学館ID」などのシステムが不正アクセスを受け、顧客のメールアドレスや氏名などおよそ228万人分の個人情報が漏えいした可能性があると発表しました。",
+          "publishedAt": "2026-12-29T21:15:30+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
+          "title": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
+          "excerpt": "大手スーパーのイトーヨーカ堂は、中国・四川省のスーパーを傘下に持つ会社の株式の大半を、現地の企業に売却することを決めました。 会社では、店舗運営への関与は続けるとしていますが、中国でのスーパーの経営…",
+          "publishedAt": "2026-12-29T21:10:39+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99311",
+          "title": "トレジャー・ファクトリー 不正アクセスで情報漏えいか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99311",
+          "excerpt": "リユース事業を手がけるトレジャー・ファクトリーは、不正アクセスによって自社の2つのECサイトの決済画面が一部改ざんされ、顧客のクレジットカード番号などを含むおよそ1900件の情報が漏えいしたおそれがあ…",
+          "publishedAt": "2026-12-29T20:47:57+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99282",
+          "title": "ソフマップ 不正アクセスで顧客情報11万件余が漏えい",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99282",
+          "excerpt": "ソフマップは、顧客からの問い合わせに利用している外部のシステムが不正アクセスを受け、11万件あまりの個人情報が漏えいしたと発表しました。",
+          "publishedAt": "2026-12-29T18:23:36+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99254",
+          "title": "情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99254",
+          "excerpt": "2026年1月から12月下旬までに不正アクセスにより国内の企業などから漏えい、または漏えいした可能性がある情報の件数は、2025年1年間のおよそ17倍にあたる、8億7000万件あまりとなったことが、民…",
+          "publishedAt": "2026-12-29T18:18:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99265",
+          "title": "三井住友海上 あいおいニッセイ 採用候補者の情報漏えい",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99265",
+          "excerpt": "損害保険大手の三井住友海上火災保険とあいおいニッセイ同和損害保険は業務委託先のサービスが不正アクセスを受け、キャリア採用候補者の個人情報が漏えいしたと発表しました。",
+          "publishedAt": "2026-12-29T19:27:40+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
+          "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
+          "excerpt": "パレスチナのガザ地区では、停戦合意のあともイスラエル軍の攻撃で死者が増え続け、2023年の戦闘開始以降の死者が7万5000人を超えたと現地当局が発表しました。ガザ地区は冬の雨期に入り、幼い子どもが寒さ…",
+          "publishedAt": "2026-12-30T09:51:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+          "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+          "excerpt": "新たに着任したロシア駐在の宇山大使は29日、ロシア外務省の高官と会談し、治安機関に拘束されている北海道新聞の記者の即時解放を強く求めました。",
+          "publishedAt": "2026-12-30T05:53:00+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99304",
+          "title": "韓国 最高裁判所長官の弾劾裁判手続きが始まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99304",
+          "excerpt": "韓国の最高裁判所長官の弾劾が妥当かどうかを判断する憲法裁判所の手続きが29日始まりました。これについて若い世代は司法の独立と三権分立を脅かすと反対の声をあげていて、審理の行方が注目されています。",
+          "publishedAt": "2026-12-29T20:40:09+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99290",
+          "title": "キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99290",
+          "excerpt": "アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、外務省は12月29日、キューバ全土の「危険情報」をこれまでの渡航にあたって十分に注意するよう呼びかけるレベル1から、「渡航中止勧告」のレベル…",
+          "publishedAt": "2026-12-29T18:45:49+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261229de99268",
+          "title": "アメリカとキューバ 今後の対話は不透明な情勢に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99268",
+          "excerpt": "アメリカのトランプ大統領は28日、カリブ海の社会主義国キューバを攻撃したあと、ルビオ国務長官とキューバ側の電話協議がこの日と翌日に予定されていると主張しました。一方、キューバ政府はアメリカとの外交関係…",
+          "publishedAt": "2026-12-29T19:30:06+09:00",
+          "fetchedAt": "2026-12-30T10:47:39+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

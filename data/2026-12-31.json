@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-31",
+  "runs": [
+    "2026-12-31T10:30:53+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99596",
+          "title": "【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99596",
+          "excerpt": "強い冬型の気圧配置などの影響で元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。 最新の気象情報や交通情報を確認し、移動の時間帯や経路の変更を検討するな…",
+          "publishedAt": "2026-12-31T07:40:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+          "title": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+          "excerpt": "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は大雪や猛吹雪による交通への影…",
+          "publishedAt": "2026-12-31T06:08:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+          "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+          "excerpt": "アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。",
+          "publishedAt": "2026-12-31T08:51:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+          "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+          "excerpt": "30日夜、新潟市秋葉区で車3台が関係する事故があり、このうち1台の軽乗用車に乗っていた4歳の女の子など3人が死亡しました。当時、現場周辺の道路は凍結していたということで、警察が詳しい状況を調べています…",
+          "publishedAt": "2026-12-31T06:27:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+          "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+          "excerpt": "アメリカによるキューバへの軍事攻撃をめぐり、キューバのディアスカネル大統領は「降伏はありえない」として圧力には屈しないという姿勢を強調しました。一方、アメリカでは1月から議会の主導権を握る野党 民主党…",
+          "publishedAt": "2026-12-31T06:53:47+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+          "title": "群馬 草津白根山の本白根山 噴火警戒レベル2に 噴石に警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+          "excerpt": "群馬県にある草津白根山の「本白根山」で火山性地震や火山性微動が増加し、気象庁は31日午前、火口周辺警報を発表し、噴火警戒レベルを「2」に引き上げました。「本白根山」の火口からおおむね1キロの範囲で大き…",
+          "publishedAt": "2026-12-31T07:17:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+          "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+          "excerpt": "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
+          "publishedAt": "2026-12-31T06:59:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99548",
+          "title": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99548",
+          "excerpt": "障害がある人への虐待が確認された件数は、昨年度、全国で4088件で、統計を取り始めてから最も多くなりました。",
+          "publishedAt": "2026-12-31T08:07:29+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99547",
+          "title": "【動画】Pickup NEWS（12月31日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99547",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2026-12-31T06:45:26+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99578",
+          "title": "東北・上越新幹線など 元日～2日 強風で遅れや運休の可能性",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99578",
+          "excerpt": "強風の影響で、東北・上越・北陸・山形・秋田の各新幹線は、元日から2日にかけて運転の遅れや取りやめが発生する可能性があるということです。 JR東日本などは最新の情報を確認するよう呼びかけています。",
+          "publishedAt": "2026-12-31T06:24:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99538",
+          "title": "男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99538",
+          "excerpt": "今月19日、北海道弟子屈町の共同住宅で男性が死亡しているのが見つかり、警察は、事件後、なたを所持していたとして逮捕していた隣の部屋に住む女の容疑者が、男性を殺害したなどとして、強盗殺人の疑いで再逮捕し…",
+          "publishedAt": "2026-12-30T20:52:12+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
+          "title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
+          "excerpt": "日本の探偵小説の父、江戸川乱歩が30年以上にわたって書き続けてきた日記が見つかりました。創作への苦悩やトリックの構想などがつづられていて、調査した専門家は「日本の探偵小説史にとって大変な発見だ」として…",
+          "publishedAt": "2026-12-30T18:00:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99495",
+          "title": "東北新幹線 全線で運転再開",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99495",
+          "excerpt": "JR東日本によりますと、東北新幹線は福島駅と宮城県の白石蔵王駅の間を走っていた上り列車で異音を確認したため、東京駅と盛岡駅の間の上下線で運転を見合わせていましたが、午後5時5分に全線で運転を再開しまし…",
+          "publishedAt": "2026-12-30T17:13:43+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99440",
+          "title": "兵庫 明石 大蔵海岸陥没事故から25年 市長らが再発防止誓う",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99440",
+          "excerpt": "兵庫県明石市で、当時4歳の女の子が陥没した砂浜に埋まって亡くなった事故から30日で25年となり、市長らが現場で花を手向けて再発防止を誓いました。",
+          "publishedAt": "2026-12-30T13:28:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99439",
+          "title": "子どもの学習費 ほぼすべての学校段階で過去最高に 文科省調査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99439",
+          "excerpt": "昨年度1年間に学校や塾などで保護者が子ども1人にかけた学習費は、公立、私立を問わず、ほぼすべての学校段階で過去最高となっていたことが文部科学省の調査で分かりました。",
+          "publishedAt": "2026-12-30T12:56:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99426",
+          "title": "世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99426",
+          "excerpt": "東京 世田谷区の住宅で一家4人が殺害された事件から26年となるのに合わせ、遺族の会が30日、4人の墓を訪れて事件の早期解決を訴えました。",
+          "publishedAt": "2026-12-30T12:53:45+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+          "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+          "excerpt": "アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…",
+          "publishedAt": "2026-12-31T08:06:28+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
+          "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
+          "excerpt": "メガバンクの1つ、三井住友銀行は、1兆円規模の資金を投じてインドの大手銀行を買収することを正式に発表しました。成長が続くインドに本格進出し、現地企業の旺盛な資金需要を取り込むねらいがあります。",
+          "publishedAt": "2026-12-30T20:24:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99487",
+          "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99487",
+          "excerpt": "東京証券取引所で1年の取引を締めくくる「大納会」が開かれ、出席した関係者らは来年の株価上昇を祈念しました。",
+          "publishedAt": "2026-12-30T19:12:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99523",
+          "title": "円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99523",
+          "excerpt": "30日の東京外国為替市場、円相場は1ドル=162円台の円安ドル高水準での取引となりました。",
+          "publishedAt": "2026-12-30T18:08:01+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99429",
+          "title": "株価 6万1000円余でことしの取引終える 年末終値では過去最高",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99429",
+          "excerpt": "ことし最後の取引となった30日の東京株式市場、株価は小幅に値上がりし、日経平均株価の終値は6万1060円と、年末の終値としては去年を1万円余り上回って、これまでで最も高くなりました。",
+          "publishedAt": "2026-12-30T16:22:14+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74171",
+          "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月31日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74171",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる12月31日（日本時間）の…",
+          "publishedAt": "2026-12-31T08:53:04+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
+          "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
+          "excerpt": "フィギュアスケートの荒川静香さんや浅田真央さんを指導したことでも知られ、今月亡くなった、ロシア フィギュアスケート界の重鎮、タチアナ・タラソワさんのお別れ会がモスクワで開かれ、教え子たちが功績をたたえ…",
+          "publishedAt": "2026-12-31T05:41:58+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74091",
+          "title": "【詳細】ロシア ウクライナに軍事侵攻（12月30日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74091",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる30日（日本時間）の動きを…",
+          "publishedAt": "2026-12-30T20:19:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261111de74090",
+          "title": "【詳細】ロシア ウクライナに軍事侵攻（12月29日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261111de74090",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる29日（日本時間）の動きを…",
+          "publishedAt": "2026-12-29T20:15:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99543",
+          "title": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99543",
+          "excerpt": "トランプ政権によるキューバへの攻撃を受け、アメリカの国際法の専門家150人以上が「キューバへの攻撃や脅しに法的根拠はない」とする声明を連名で公表しました。",
+          "publishedAt": "2026-12-30T20:07:18+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99452",
+          "title": "北朝鮮キム総書記「日本は地域の最も重大な安全保障上の脅威」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99452",
+          "excerpt": "北朝鮮のキム・ジョンウン(金正恩)総書記は、最高人民会議での演説で、日本について「地域の最も重大な安全保障上の脅威だ」などと主張し、追加の対抗措置をとったと明らかにしました。",
+          "publishedAt": "2026-12-30T14:07:41+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99451",
+          "title": "“中国軍 台湾上陸作戦能力 大幅向上させる可能性”米国防総省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99451",
+          "excerpt": "アメリカ国防総省は中国の軍事動向に関する報告書を公表し、中国軍が新たな船舶を導入して台湾への上陸作戦能力を大幅に向上させる可能性があると指摘しました。",
+          "publishedAt": "2026-12-30T14:02:35+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99423",
+          "title": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99423",
+          "excerpt": "アメリカによるキューバへの軍事攻撃をめぐり、トランプ大統領は29日「ルビオ国務長官がキューバ側と日々協議を続けている」と述べました。一方で、キューバ政府は圧力のもとでは対話には応じないとしていて、今後…",
+          "publishedAt": "2026-12-30T21:02:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261230de99404",
+          "title": "北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99404",
+          "excerpt": "北朝鮮のキム・ジョンウン(金正恩)総書記が最高人民会議で演説し、アメリカによるキューバへの攻撃を非難した一方で、トランプ大統領との個人的な関係に言及し、対話の再開はアメリカ次第だと強調しました。",
+          "publishedAt": "2026-12-30T11:40:00+09:00",
+          "fetchedAt": "2026-12-31T10:30:53+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

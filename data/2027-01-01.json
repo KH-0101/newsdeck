@@ -1,0 +1,346 @@
+{
+  "date": "2027-01-01",
+  "runs": [
+    "2027-01-01T10:49:07+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+          "title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+          "excerpt": "強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。 気象予報士の南利幸さんの…",
+          "publishedAt": "2027-01-01T07:52:06+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
+          "title": "東京スカイツリーで初日の出 雲の隙間から昇る太陽に拍手",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
+          "excerpt": "元日のきょう、東京 墨田区の東京スカイツリーには朝早くから家族連れなどが訪れ、高さ350メートルの展望台から見える初日の出を楽しみました。",
+          "publishedAt": "2027-01-01T10:29:54+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99911",
+          "title": "各地で住宅火災相次ぐ 横浜では3人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99911",
+          "excerpt": "各地で住宅火災が相次いでいます。横浜市では住宅から火が出て、消防によりますと男女3人が死亡したということです。",
+          "publishedAt": "2027-01-01T10:11:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+          "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+          "excerpt": "強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。大雪や猛吹雪による車の立往生…",
+          "publishedAt": "2027-01-01T06:15:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99720",
+          "title": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99720",
+          "excerpt": "能登半島地震の発生から1日で3年です。地震のあとに体調が悪化するなどして亡くなる「災害関連死」と認定された人は今も増え、地震による死者は770人にのぼっています。被災した地域では人口減少が加速し人手不…",
+          "publishedAt": "2027-01-01T05:25:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
+          "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
+          "excerpt": "天皇皇后両陛下はことしも地震で大きな被害を受けた地域を巡り、復興状況を視察するとともに、被災した人たちと交流される見通しです。",
+          "publishedAt": "2027-01-01T00:02:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+          "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+          "excerpt": "ニューヨーク株式市場は31日、2026年の取り引きを終え、ダウ平均株価の年間の上昇率はおよそ3％となりました。 当初はアメリカの景気やAIに対する期待感などを背景に株価は上昇基調にありましたが、リス…",
+          "publishedAt": "2027-01-01T07:24:14+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99884",
+          "title": "福島 泉崎村の住宅で火災 2人の遺体が見つかる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99884",
+          "excerpt": "1日朝、福島県泉崎村の住宅で火事があり、焼け跡から2人の遺体が見つかりました。この住宅に住む2人と連絡が取れなくなっていて、警察が身元の確認を進めています。",
+          "publishedAt": "2027-01-01T09:15:37+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99778",
+          "title": "【動画】Pickup NEWS（1月1日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99778",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2027-01-01T06:55:05+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99827",
+          "title": "能登半島地震から3年 地震活動は低下も引き続き注意を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99827",
+          "excerpt": "能登半島地震の発生から1日で3年です。石川県能登地方とその周辺では地震活動はしだいに低下しているものの、気象庁は、地震活動が活発化した2020年12月より前の状況には戻っていないとして引き続き地震活動…",
+          "publishedAt": "2027-01-01T06:26:30+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99825",
+          "title": "長野市 3人が暮らす住宅で火災 2人が遺体で見つかる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99825",
+          "excerpt": "1日未明、長野市の住宅から火が出て、焼け跡から2人が遺体で見つかりました。警察によりますと、住宅には家族が3人で暮らしていて、このうち2人と連絡が取れなくなっているということで、警察が身元の確認を進め…",
+          "publishedAt": "2027-01-01T05:57:20+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99781",
+          "title": "秋田 大みそかに無病息災願う「男鹿のナマハゲ」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99781",
+          "excerpt": "大みそかの夜、秋田県男鹿市では鬼のような面をかぶった男性が地域の家々をまわって無病息災を願う伝統行事「男鹿のナマハゲ」が行われています。",
+          "publishedAt": "2026-12-31T19:55:32+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99779",
+          "title": "熊本 宇城 避難生活送る人たちに年越しそば",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99779",
+          "excerpt": "大みそかの12月31日、7月の熊本地震で震度7の揺れを観測した熊本県宇城市では、避難所で生活を続ける人たちに年越しそばがふるまわれました。",
+          "publishedAt": "2026-12-31T19:23:48+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99620",
+          "title": "18歳の新成人は110万人 過去4番目の少なさ 総務省推計",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99620",
+          "excerpt": "新年を18歳で迎える新成人は110万人と、前の年より1万人増えたものの、総務省が推計を始めてから4番目の少なさとなりました。",
+          "publishedAt": "2026-12-31T17:53:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99695",
+          "title": "年末ジャンボ宝くじ 当選番号決まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99695",
+          "excerpt": "1等と前後賞あわせて10億円が当たる「年末ジャンボ宝くじ」のことしの抽せん会が開かれ、当せん番号が決まりました。",
+          "publishedAt": "2026-12-31T14:44:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99661",
+          "title": "大みそか 各地で新年迎える動き 「年越しそば」「おたき上げ」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99661",
+          "excerpt": "大みそかの31日、「年越しそば」や「おたき上げ」など、新年を迎える各地の動きを取材しました。「うどん県」としてPRしている香川では、「年越しうどん」を食べようと午前中から多くの人が店を訪れていたほか、…",
+          "publishedAt": "2026-12-31T17:54:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
+          "title": "尖閣諸島周辺の接続水域 中国海警局の年間航行日数が過去最多",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
+          "excerpt": "沖縄県の尖閣諸島周辺の「接続水域」を中国海警局の船が31日も航行し、ことし1年間に中国当局の船が接続水域を航行した日数は358日となって、これまでで最も多くなりました。 第11管区海上保安本部によりま…",
+          "publishedAt": "2026-12-31T12:05:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99634",
+          "title": "年越しそば 多くの人でにぎわう 物価高で値上げも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99634",
+          "excerpt": "大みそかの31日、都内のそば店では年越しそばを求める多くの人でにぎわっています。",
+          "publishedAt": "2026-12-31T11:59:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+          "title": "経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+          "excerpt": "2027年の春闘について、経団連の筒井会長は報道各社のインタビューで、大企業の側から取引先の中小企業に対してコスト上昇分の価格転嫁に向けて積極的に働きかけることで、中小企業の高い水準の賃上げにつなげて…",
+          "publishedAt": "2027-01-01T00:05:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99797",
+          "title": "日鉄ソリューションズ 採用情報の配信登録者の情報が漏えいか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99797",
+          "excerpt": "システム開発を手がける「日鉄ソリューションズ」は、業務委託先のサービスが不正アクセスを受け、採用活動の情報配信サービスに登録していた人の個人情報が漏えいしたおそれがあると発表しました。 漏えいしたお…",
+          "publishedAt": "2026-12-31T21:04:50+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
+          "title": "トランプ大統領 中国車などの販売を禁止する法案に署名",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
+          "excerpt": "アメリカのトランプ大統領は、中国などの自動車についてアメリカ国内での販売や生産を原則、禁止する法案に署名しました。法律の成立によって中国車はアメリカ市場から長期にわたって事実上、締め出されることになり…",
+          "publishedAt": "2026-12-31T18:24:32+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99628",
+          "title": "「こどもNISA」 1月から開始へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99628",
+          "excerpt": "個人投資家向けの優遇税制「NISA」は、1月から、長期の資産形成を目指す「つみたて投資枠」に限って年齢制限が撤廃され、0歳から17歳の未成年も利用できるようになります。",
+          "publishedAt": "2026-12-31T11:26:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+          "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+          "excerpt": "EU＝ヨーロッパ連合は、ウクライナへの軍事侵攻を続けるロシアに圧力を強めようと、1日からロシア産のLNG＝液化天然ガスの輸入を全面的に禁止しました。",
+          "publishedAt": "2027-01-01T09:10:16+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99872",
+          "title": "仏マクロン大統領「ウクライナ支援の継続を」後任選挙控え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99872",
+          "excerpt": "フランスのマクロン大統領は、大統領として最後となる新年のテレビ演説を行い、ウクライナでの平和の実現に向け、ロシアに抵抗するために必要な軍事面や財政面での支援を続けるべきだと強調しました。",
+          "publishedAt": "2027-01-01T08:59:49+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99823",
+          "title": "プーチン大統領 新年演説で侵攻継続の姿勢 一時停戦言及せず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99823",
+          "excerpt": "ロシアのプーチン大統領は、新年に向けた演説で、まもなく5年を迎えるウクライナへの軍事侵攻を継続する姿勢を示す一方、現在行われている一時的な停戦や今後の和平協議については言及しませんでした。",
+          "publishedAt": "2027-01-01T06:57:13+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99829",
+          "title": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99829",
+          "excerpt": "ロシアとウクライナは年末年始にあわせた48時間の停戦期間に入り、これまでにミサイルなどを使った大規模な攻撃は伝えられていません。ただ、双方が相手の違反行為を主張していて、停戦が維持されるかが焦点です。",
+          "publishedAt": "2027-01-01T05:34:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99828",
+          "title": "韓国ソウルで年越しイベント 寒波で冷え込むも大勢が新年祝う",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99828",
+          "excerpt": "韓国の首都ソウルでも年越しのカウントダウンのイベントが開かれ、氷点下の気温の中、多くの人たちが夜空を彩る花火を見守りながら新しい年を迎えました。",
+          "publishedAt": "2027-01-01T05:17:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99815",
+          "title": "中国 習近平国家主席が新年祝辞 党大会に向けて団結呼びかけ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99815",
+          "excerpt": "中国の習近平国家主席は新年のメッセージで、2027年後半に開かれる5年に1度の共産党大会について「中国式現代化の壮大な青写真を描く」と述べ、団結を呼びかけました。",
+          "publishedAt": "2027-01-01T04:38:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99805",
+          "title": "トルコ ロシア製の地対空ミサイルを国外へ移送",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99805",
+          "excerpt": "アメリカから最新鋭のステルス戦闘機の調達を目指すトルコは、アメリカとの関係が悪化する原因となったロシア製の地対空ミサイルシステムを国外へ移送したと発表しました。トルコとしてはアメリカとの長年の外交課題…",
+          "publishedAt": "2027-01-01T00:09:09+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99786",
+          "title": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99786",
+          "excerpt": "インド政府が直轄地とするジャム・カシミールで雪崩が発生し、これまでに28人が死亡したほか、60人の行方が分からなくなっていて、軍や警察が救助活動にあたっています。",
+          "publishedAt": "2026-12-31T22:54:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
+          "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
+          "excerpt": "アメリカの複数のメディアは、トランプ大統領が、イランに対する大規模な軍事攻撃の再開を本格的に検討していると報じました。一方で、攻撃の規模などをめぐって意見が分かれ、トランプ大統領は最終的な決定を行って…",
+          "publishedAt": "2026-12-31T19:01:54+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
+          "title": "中国 「反スパイ法」新たな実施条例 AIやドローン利用が対象に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
+          "excerpt": "中国政府は、スパイ行為を取り締まる「反スパイ法」の運用基準を定めた実施条例を新たに公布し、AIやドローンを利用して国家の安全を脅かすことなどが対象に明記されました。「反スパイ法」をめぐっては日系企業な…",
+          "publishedAt": "2026-12-31T13:45:31+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+          "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+          "excerpt": "キューバへの軍事攻撃をめぐり、アメリカの複数のメディアは、トランプ大統領が議会に対して29日付けの書簡で攻撃について正式に通知したと伝えました。アメリカの複数のメディアによりますと、書簡では、キューバ…",
+          "publishedAt": "2026-12-31T16:28:00+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
+          "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
+          "excerpt": "年末で任期を終える国連のグテーレス事務総長は、正式な後任がいまだ決まらない異例の事態のなか、多くの職員や外交官に見送られながら国連本部をあとにしました。",
+          "publishedAt": "2026-12-31T11:22:18+09:00",
+          "fetchedAt": "2027-01-01T10:49:07+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}

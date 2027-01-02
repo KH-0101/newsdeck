@@ -1,0 +1,256 @@
+{
+  "date": "2027-01-02",
+  "runs": [
+    "2027-01-02T10:50:38+09:00"
+  ],
+  "sources": [
+    {
+      "feedId": "nhk-main",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+          "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+          "excerpt": "アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…",
+          "publishedAt": "2027-01-02T10:45:39+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+          "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+          "excerpt": "アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…",
+          "publishedAt": "2027-01-02T10:35:29+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00177",
+          "title": "北・東日本で大雪のおそれ 北海道では猛吹雪も 交通影響警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177",
+          "excerpt": "強い冬型の気圧配置の影響で、北日本の日本海側や北陸を中心に大雪となっていて、風が強まっている北海道では見通しの全くきかない猛吹雪となるところもある見込みです。 大雪は3日にかけて続く見込みで、帰省先…",
+          "publishedAt": "2027-01-02T10:31:56+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270102de00309",
+          "title": "福島県に「短時間大雪」の気象防災速報 交通影響に厳重警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00309",
+          "excerpt": "福島県では雪の量が急激に増え、気象庁は2日午前9時58分に「短時間大雪」の気象防災速報を発表しました。 福島県では午前9時までの6時間の降雪量が、金山町で39センチ、西会津町で37センチにのぼる大雪…",
+          "publishedAt": "2027-01-02T10:07:20+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261231de99714",
+          "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99714",
+          "excerpt": "強い冬型の気圧配置が続く影響で、北日本と東日本では大雪となるおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。車の立往生など交通への影響に警戒し、電線や樹木への着雪による停電、…",
+          "publishedAt": "2027-01-01T19:14:00+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+          "title": "【交通影響】空の便 一部が欠航 新幹線も運転取りやめ可能性",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+          "excerpt": "強風や大雪により、2日も交通機関に影響が出ています。",
+          "publishedAt": "2027-01-02T08:27:41+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+          "title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+          "excerpt": "1日夜、東京 渋谷区にある貴金属販売店に2人が押し入り、金のネックレスなどが奪われました。店に入ってショーケースを割り、逃げるまで30秒ほどだったということで、警視庁は強盗事件として2人の行方を捜査し…",
+          "publishedAt": "2027-01-02T01:51:00+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-society",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261228de98869",
+          "title": "復興シンボル 輪島「朝市通り」再生へ にぎわい戻るか課題",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98869",
+          "excerpt": "2024年の能登半島地震直後の大規模火災で一帯が焼失した石川県輪島市の中心部に位置する「朝市通り」の周辺は、地震から3年がたったいま、店舗などが入る予定の商業施設や住宅の建設など新しい街づくりが進めら…",
+          "publishedAt": "2027-01-02T10:46:13+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99826",
+          "title": "能登半島地震3年“住まい移行期”で再建状況に差 心のケア課題",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99826",
+          "excerpt": "能登半島地震から3年となり、被災した地域は災害公営住宅に入居する人や自宅を再建する人が徐々に増えてくるいわば“住まいの移行期”に入っています。 一方、石川県内では依然として1万2000人以上が仮設住…",
+          "publishedAt": "2027-01-02T10:38:52+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270102de00262",
+          "title": "【気象予報士解説】日本海側で大雪 北日本は猛吹雪に警戒を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00262",
+          "excerpt": "強い冬型の気圧配置が続く影響で、北日本と東日本では、3日にかけて大雪となるおそれがあるほか、北海道では見通しの全くきかない猛吹雪となるところもある見込みです。車の立往生など交通への影響に警戒し、電線や…",
+          "publishedAt": "2027-01-02T08:50:01+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00147",
+          "title": "【動画】Pickup NEWS（1月2日）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00147",
+          "excerpt": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+          "publishedAt": "2027-01-02T06:56:06+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00095",
+          "title": "東北新幹線 運転再開",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00095",
+          "excerpt": "JR東日本によりますと、東北新幹線は車両点検の影響で、東京と仙台の間の下り線で運転を見合わせていましたが、午後5時35分に運転を再開しました。",
+          "publishedAt": "2027-01-01T18:06:45+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00045",
+          "title": "明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00045",
+          "excerpt": "1日午後、東京 渋谷区の明治神宮で木が倒れ、初詣に訪れていた男女5人がけがをしました。いずれも意識はあり軽傷とみられるということです。当時、風が強まっていたということで、警視庁などが詳しい状況を調べて…",
+          "publishedAt": "2027-01-01T18:45:00+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
+          "title": "東北 山形など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
+          "excerpt": "強風や大雪により、交通機関に影響が出ています。",
+          "publishedAt": "2027-01-02T05:57:00+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99969",
+          "title": "皇居で「新年祝賀の儀」 天皇陛下が新年のあいさつ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99969",
+          "excerpt": "元日のきょう、皇居では「新年祝賀の儀」が行われ、天皇陛下が「国民の幸せと国の発展を祈ります」などと新年のあいさつをされました。",
+          "publishedAt": "2027-01-01T15:13:22+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99863",
+          "title": "徳島 複合レジャー施設で異臭騒ぎ のどの痛みなど訴え12人搬送",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99863",
+          "excerpt": "1日未明、徳島市の複合レジャー施設で異臭騒ぎがあり、ボウリングをしていた複数のグループの男女あわせて12人がのどの痛みなどを訴え、病院に搬送されました。いずれも症状は軽いということで、警察と消防が原因…",
+          "publishedAt": "2027-01-01T12:14:14+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99945",
+          "title": "神社で倒木 子ども含む参拝客3人がけが 病院に搬送 広島 福山",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99945",
+          "excerpt": "1日午前、広島県福山市の神社で高さおよそ20メートルの木が倒れ、初詣に来ていた子どもを含む参拝客3人が巻き込まれてけがをしました。警察によりますと、搬送時、いずれも意識はあったということです。",
+          "publishedAt": "2027-01-01T13:22:15+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-business",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
+          "title": "ことしの日本経済 緩やかな成長見通し 個人消費は見方分かれる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
+          "excerpt": "ことし・2027年の日本経済について、民間エコノミストの予測では、企業の設備投資がけん引する形で緩やかな成長が続く見通しです。一方、個人消費の強さについては見方が分かれていて、賃上げなどを通じて力強い…",
+          "publishedAt": "2027-01-02T05:16:00+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+          "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+          "excerpt": "郵便事業の赤字が続く日本郵便は、はがきの料金をことし10月にも現在の85円から120円に値上げする方針を固めました。人件費や輸送費が上昇する中、会社は値上げによって収支を改善させ郵便サービスの維持を図…",
+          "publishedAt": "2027-01-01T13:10:16+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "feedId": "nhk-world",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261125de81129",
+          "title": "【詳細】ロシア ウクライナに軍事侵攻（1月1日の動き）",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261125de81129",
+          "excerpt": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる1日（日本時間）の動きを随…",
+          "publishedAt": "2027-01-02T05:23:57+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270102de00205",
+          "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00205",
+          "excerpt": "ロシアとウクライナの年末年始にあわせた48時間の停戦は、日本時間の2日朝、終了しました。双方が相手の違反行為があったと主張し、反撃を行ったと明らかにしていて、激しい戦闘が再開することも懸念されます。",
+          "publishedAt": "2027-01-02T06:34:39+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+          "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+          "excerpt": "アメリカのトランプ政権は、カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました。 発動されれば、日系を含め各国の自動車メーカーのサプライチェーンに打撃とな…",
+          "publishedAt": "2027-01-01T20:17:38+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00139",
+          "title": "北朝鮮 キム総書記 対空ミサイルの生産工場を視察",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00139",
+          "excerpt": "北朝鮮のメディアは、キム・ジョンウン（金正恩）総書記が軍需工場を視察し、この工場で生産された対空ミサイルで、12月、弾道ミサイルの迎撃に成功したと明らかにしました。",
+          "publishedAt": "2027-01-01T20:05:12+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20270101de00055",
+          "title": "台湾総統「台湾は台湾 中国は中国 混同してはならない」と強調",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00055",
+          "excerpt": "アメリカのトランプ大統領が台湾を中国の一部だと表現したなどと報じられたことについて、台湾の頼清徳総統は「台湾は台湾、中国は中国であり台湾製と中国製を混同してはならない」と強調しました。",
+          "publishedAt": "2027-01-01T15:18:49+09:00",
+          "fetchedAt": "2027-01-02T10:50:38+09:00",
+          "summary": null
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}
